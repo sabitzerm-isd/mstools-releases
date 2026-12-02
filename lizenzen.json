@@ -1,6 +1,6 @@
 {
   "format": 3,
-  "ausgestellt": "2026-12-01T07:50:48",
+  "ausgestellt": "2026-12-02T15:37:49",
   "salz": "bfa7e5aa9d925eca60fdb20df2e68499",
   "iterationen": 100000,
   "freigaben": [
@@ -273,11 +273,10 @@
     "mslg-laufgelaender",
     "mslg-unterlauf",
     "msmontagestoss",
+    "mspr-fassadenraster",
     "mspr-rab-abdeckleiste",
     "mspr-rab-lamellendach",
     "mspruefung",
-    "mspunktwolke-auto",
-    "mspunktwolke-kontrolle",
     "msrohrlaser",
     "msstandardtreppe",
     "mstreppe",

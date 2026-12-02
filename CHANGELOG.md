@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.101 — 2026-12-02
+
+- **Seitenleiste merkt sich die Höhe des unteren Bereichs:** Wer die Trennlinie zwischen dem Werkzeugbaum und den Symbolen des gewählten Knotens verschiebt, findet den unteren Bereich nach dem nächsten HiCAD-Start wieder in derselben Höhe (gespeichert in den Einstellungen, `kachelbereichHoehe`).
+
 ## v1.100 — 2026-11-26
 
 - **Ruhiger HiCAD-Start:** Fenster, die MSTools von sich aus öffnet – Lizenzhinweis, neue Plugin-Version, neue oder neuere Werkzeuge übernehmen, Werkzeuge reparieren, Tastenkürzel übernehmen –, erscheinen erst etwa **10 Sekunden nach dem Start**, wenn HiCAD nichts mehr zu tun hat, und **immer nur eines**: das nächste erst, wenn das vorige geschlossen ist. Vorher sprangen sie beim Start teils gleichzeitig auf und lagen übereinander.

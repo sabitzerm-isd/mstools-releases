@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.102.0 — 2026-12-06
+
+### Geändert
+- Seitenleiste: Die Baumansicht bleibt weiß, wenn irgendwo in HiCAD ein Dialog offen ist. Bisher färbte sie sich grau, sobald HiCAD das Fenster während eines Dialogs sperrte.
+
 ## v1.101 — 2026-12-02
 
 - **Seitenleiste merkt sich die Höhe des unteren Bereichs:** Wer die Trennlinie zwischen dem Werkzeugbaum und den Symbolen des gewählten Knotens verschiebt, findet den unteren Bereich nach dem nächsten HiCAD-Start wieder in derselben Höhe (gespeichert in den Einstellungen, `kachelbereichHoehe`).

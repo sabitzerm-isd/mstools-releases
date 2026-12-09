@@ -1,6 +1,6 @@
 {
   "format": 3,
-  "ausgestellt": "2026-12-09T15:58:44",
+  "ausgestellt": "2026-12-09T23:06:35",
   "salz": "bfa7e5aa9d925eca60fdb20df2e68499",
   "iterationen": 100000,
   "freigaben": [
@@ -154,6 +154,7 @@
     "msfassade-zv21",
     "msfassade-zv38",
     "msfassadenkonsole",
+    "msgittermast",
     "mshalle",
     "mshalle-1",
     "mshalle-2",
@@ -286,9 +287,11 @@
     "msstandardtreppe",
     "msstuetzenstoss",
     "mstreppe",
+    "mswh-wandhandlauf",
     "passteil",
     "rasteraufteilung",
     "schiebetor",
+    "schweissnaht",
     "stueckliste",
     "tankstellenueberdachung",
     "voest-tuerkonfigurator",

@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.110.0 — 2026-12-09
+
+### Geändert
+- **Kürzere Versionsanzeige in der Seitenleiste** (Anwenderwunsch: die langen Nummern müllen die Liste zu):
+  - Datumsversionen erscheinen kurz als Datum: `2026.09.30.1954` → `30.09.26`. Die volle Version steht im Tooltip.
+  - Statt des Worts „GitHub“ steht das **GitHub-Zeichen** in der Standfarbe (grün gleich, orange lokal neuer, blau GitHub neuer).
+  - Ist auf GitHub dieselbe Version, steht nur das grüne Zeichen, ohne die Nummer ein zweites Mal. Die Nummer kommt nur, wenn sie abweicht.
+
 ## v1.109.0 — 2026-12-09
 
 ### Geändert

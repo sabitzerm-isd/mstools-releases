@@ -1,6 +1,6 @@
 {
   "format": 3,
-  "ausgestellt": "2026-12-09T14:18:46",
+  "ausgestellt": "2026-12-09T15:58:44",
   "salz": "bfa7e5aa9d925eca60fdb20df2e68499",
   "iterationen": 100000,
   "freigaben": [
@@ -123,7 +123,10 @@
   "test": {},
   "internGesperrt": [
     "attributuebertragung",
+    "gartentor-konfigurator",
+    "gartentor-konfigurator-2",
     "gelaender-anschnitt",
+    "gittertuere-konfigurator",
     "glasgelaender-konfigurator",
     "ki-aktiv",
     "ki-blechcheck",
@@ -281,9 +284,11 @@
     "mspruefung",
     "msrohrlaser",
     "msstandardtreppe",
+    "msstuetzenstoss",
     "mstreppe",
     "passteil",
     "rasteraufteilung",
+    "schiebetor",
     "stueckliste",
     "tankstellenueberdachung",
     "voest-tuerkonfigurator",

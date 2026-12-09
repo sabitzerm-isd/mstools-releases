@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.115.0 — 2026-12-09
+
+### Geändert
+- **Alle Kundenlisten gleich** (Anwenderwunsch): Export, Kunden-Übersicht und Kundendaten zeigen dieselben Kunden in derselben Form – oben der Name, darunter „Nr. … · Lizenz … · n Werkzeuge“ – alphabetisch, „Intern (ohne Kunde)“ jeweils zuerst (in Export und Kunden-Übersicht).
+  - **Kundendaten:** neuer Standardfilter „Kunden wie im Export“ (Kundenliste des Exports und Lizenzregister). Kunden, die dort stehen, aber noch nicht in der Kundendatenbank, ergänzt MSTools beim Öffnen automatisch (wie „Aus Bestand übernehmen“: nur ergänzen, nichts überschreiben). Die übrigen Filter bleiben wählbar.
+  - **Kunden-Übersicht:** dieselbe Quelle wie der Export; „Intern (ohne Kunde)“ zeigt die interne Freigabe gegen das interne Paket auf GitHub.
+- **Kurze Datumsversionen auch im Export und in der Kunden-Übersicht** (Anwenderwunsch): `2026.11.10.0824` erscheint als `10.11.26` – in der Versionsspalte, im „Intern …“-Feld und bei „GitHub …“. Verglichen wird weiter mit der vollen Version.
+- **Export: Zeilenfarbe nach GitHub-Stand** (Anwenderwunsch): aktuell hochgeladen = grün, hier geändert = rot, auf GitHub neuer = kräftiger rot; noch nie hochgeladen bleibt hellblau.
+
 ## v1.114.0 — 2026-12-09
 
 ### Neu

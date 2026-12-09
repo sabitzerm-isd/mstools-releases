@@ -1,5 +1,19 @@
 # Changelog
 
+## v1.106.0 — 2026-12-09
+
+### Neu
+- **Tastenbelegung sichern und auf einen anderen Rechner übertragen.** In der Tasten-Karte unten rechts:
+  - **Sichern …** schreibt die eingerichteten Tasten in eine Datei (`MSTools-Tasten.json`, Vorschlag: OneDrive\MSTools-Sicherung).
+  - **Laden …** setzt eine solche Datei ein – auf diesem oder einem anderen Rechner. Befehle werden auf die gesicherten Tasten gelegt, fremde Makros vorher nach `sys\MSTools-Tastensicherung` gesichert. Fehlt dort ein Werkzeug, nennt MSTools die übersprungenen Befehle.
+  - Die gewählte Belegung geht außerdem in die bestehende Admin-Datensicherung (`tasten-belegung.txt`).
+
+### Geändert
+- **Die Tasten-Karte geht erst auf Klick auf das Symbol auf** (vorher schon beim Überfahren). Ein zweiter Klick schließt sie; verlässt die Maus Symbol und Karte, geht sie nach knapp einer Sekunde zu.
+- **Neues Symbol** in der Statuszeile: eine kleine Tastatur (blau, eine rote Taste) statt der dünnen Strichzeichnung.
+- **Echte HiCAD-Symbole auch für Werkzeug-Befehle:** HiCAD Clipboard (Kopieren, Einfügen, Ein/Aus) und Struktur umhängen (Ausschneiden, Einfügen) zeigen die passenden HiCAD-Symbole. Werkzeuge können in `werkzeug.json` je Befehl eine Liste `hicadBild` mitgeben.
+- Bei HiCAD-eigenen Makros zeigt das Infofeld eine aussagekräftige Kommentarzeile statt der Kopfzeile „HICAD-Next VN:…“.
+
 ## v1.105.0 — 2026-12-09
 
 ### Geändert

@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.103.0 — 2026-12-09
+
+### Geändert
+- **Paket-Import bricht an einer gesperrten Datei nicht mehr ab.** Bisher endete der Import bei der ersten Datei, die HiCAD gerade geladen hatte (z. B. die Brücken-DLL eines Werkzeugs nach dem Doppelklick auf ein Feature). Alle Dateien danach und die Übernahme in die Werkzeugliste fehlten, das Werkzeug blieb auf dem alten Stand. Jetzt wird jede Datei einzeln behandelt:
+  - **inhaltsgleich** → bleibt unberührt, ohne Sicherung;
+  - **gesperrt** → die geladene Fassung wird umbenannt und die neue an ihren Platz gelegt – sofort da, ohne HiCAD-Neustart;
+  - **lässt sich auch nicht umbenennen** → wird vorgemerkt und nach dem HiCAD-Ende eingesetzt, spätestens beim nächsten Start; die Importmeldung nennt die Datei.
+  - Alle übrigen Dateien und die Werkzeugliste werden in jedem Fall übernommen.
+
 ## v1.102.0 — 2026-12-06
 
 ### Geändert

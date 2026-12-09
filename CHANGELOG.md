@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.111.0 — 2026-12-09
+
+### Neu
+- **Export: Knopf „⬆ Neuere hochladen“** (Anwenderwunsch): lädt in einem Schritt alle Werkzeuge hoch, die auf GitHub liegen und auf diesem Rechner neuer sind (Stand „geändert“). Vorher zeigt MSTools die Liste und fragt nach. Gilt für „Intern (ohne Kunde)“; die interne Freigabe (Haken) bleibt unverändert, „Auf GitHub veröffentlichen“ wird dafür eingeschaltet. Noch nie hochgeladene Werkzeuge nimmt der Knopf nicht mit.
+
 ## v1.110.0 — 2026-12-09
 
 ### Geändert

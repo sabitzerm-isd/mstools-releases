@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.113.0 — 2026-12-09
+
+### Geändert
+- **Export und Verwaltung sind ein Fenster: „Werkzeuge & Kunden“** (Anwenderwunsch). Für den Admin hat das Export-Fenster drei Registerkarten:
+  - **Werkzeuge & Kunden** – der bisherige Export: Kunde links, Werkzeuge mit Freigabe, Stand, GitHub und Kunden rechts; exportieren, „Neuere hochladen“, Freigaben.
+  - **HiCAD-Versionen** – die bisherige Verwaltungstabelle (Werkzeuge je HiCAD-Installation, Angleichen, Hochladen aus einer Version). „Export und Freigaben …“ springt dort jetzt in die erste Registerkarte, statt ein zweites Fenster zu öffnen.
+  - **Kundendaten** – die bisherige Kundenansicht; beim Schließen wird wie bisher gespeichert.
+  - „Exportieren“ öffnet das Fenster auf der ersten, „Werkzeuge & Kunden (Verwaltung)“ im Menü auf der zweiten Registerkarte. Ohne Admin bleibt der Export wie bisher ohne die beiden Verwaltungs-Registerkarten.
+
 ## v1.112.0 — 2026-12-09
 
 ### Neu

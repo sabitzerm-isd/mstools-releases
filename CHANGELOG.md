@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.109.0 — 2026-12-09
+
+### Geändert
+- Seitenleiste: Werkzeuge, die noch nie auf GitHub hochgeladen wurden, zeigen rechts **nichts** mehr statt „GitHub –“. Der Tooltip sagt weiterhin „Noch nicht auf GitHub“.
+
 ## v1.108.0 — 2026-12-09
 
 ### Geändert

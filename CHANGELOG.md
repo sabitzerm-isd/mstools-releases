@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.114.0 — 2026-12-09
+
+### Neu
+- **„Werkzeuge & Kunden“ ausgebaut** (Anwenderwunsch). Das Fenster hat jetzt diese Registerkarten: Werkzeuge & Export · **Kunden-Übersicht** · HiCAD-Versionen · **Importieren** · Kundendaten. „Werkzeuge & Kunden (Verwaltung)“ im Menü öffnet die Kunden-Übersicht.
+  - **Kunden-Übersicht:** links alle Kunden aus dem Lizenzregister, rechts je Werkzeug die Freigabe (dauerhaft, Test bis …, Test abgelaufen), die Version hier, die Version, die der Kunde auf GitHub bekommt (sein Paket oder das interne), und der Stand: aktuell, hier neuer, auf GitHub neuer, noch nicht auf GitHub. **„⬆ Neuere für diesen Kunden hochladen“** springt mit genau diesen Werkzeugen in den Export (die Freigaben bleiben). Was beim Kunden wirklich installiert ist, meldet MSTools nicht zurück – gezeigt wird, was er bekommen kann.
+  - **Importieren:** „Von GitHub übernehmen …“ und „Paketdatei importieren …“ direkt aus dem Fenster.
+- **HiCAD-Versionen übersichtlicher:** Im gemeinsamen Fenster entfallen dort die Kundenauswahl und „Export und Freigaben …“ (dafür gibt es eigene Registerkarten); eine Zeile erklärt die Zeichen (★ neueste, ↓ älter, ≠ anders bei gleichem Datum) und Farben.
+
 ## v1.113.0 — 2026-12-09
 
 ### Geändert

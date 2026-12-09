@@ -1,6 +1,6 @@
 {
   "format": 3,
-  "ausgestellt": "2026-12-02T15:37:49",
+  "ausgestellt": "2026-12-09T14:18:46",
   "salz": "bfa7e5aa9d925eca60fdb20df2e68499",
   "iterationen": 100000,
   "freigaben": [
@@ -47,7 +47,6 @@
       "mspunktwolke-treppe",
       "mspunktwolke-wand",
       "mspunktwolke-zylinder",
-      "msstepexport",
       "mstabslot",
       "pdfimport-start",
       "schiebetor"
@@ -66,7 +65,6 @@
       "mspunktwolke-treppe",
       "mspunktwolke-wand",
       "mspunktwolke-zylinder",
-      "msstepexport",
       "mstabslot",
       "pdfimport-start"
     ],
@@ -88,7 +86,6 @@
       "mspunktwolke-treppe",
       "mspunktwolke-wand",
       "mspunktwolke-zylinder",
-      "msstepexport",
       "mstabslot",
       "pdfimport-start"
     ],
@@ -111,7 +108,6 @@
       "mspunktwolke-treppe",
       "mspunktwolke-wand",
       "mspunktwolke-zylinder",
-      "msstepexport",
       "mstabslot",
       "pdfimport-start"
     ]
@@ -134,6 +130,7 @@
     "ms-auflager",
     "ms-steckanschluss",
     "msbandgeruest",
+    "msbohrungen",
     "msfassade-de04",
     "msfassade-de05",
     "msfassade-de08",
@@ -274,6 +271,11 @@
     "mslg-unterlauf",
     "msmontagestoss",
     "mspr-fassadenraster",
+    "mspr-fassadenraster-anschluss",
+    "mspr-fassadenraster-anschnitt",
+    "mspr-fassadenraster-gehrung",
+    "mspr-fassadenraster-glas",
+    "mspr-fassadenraster-profile",
     "mspr-rab-abdeckleiste",
     "mspr-rab-lamellendach",
     "mspruefung",

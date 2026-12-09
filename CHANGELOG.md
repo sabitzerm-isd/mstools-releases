@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.107.0 — 2026-12-09
+
+### Behoben
+- **Tasten-Karte springt nicht mehr.** Das Infofeld unter der Tastatur hat jetzt eine feste Höhe. Vorher wuchs und schrumpfte es je nach Text der Taste unter der Maus, und weil die Karte unten am Symbol hängt, sprang dabei die ganze Tastatur. Lange Beschreibungen werden gekürzt (voller Text im Tooltip).
+- **Versionen auch für Werkzeuge ohne Versionseintrag.** Werkzeuge, die nie exportiert wurden (z. B. Glasgeländer, Passteil, Anschnitte gerade), hatten in der Werkzeugliste keine Version und zeigten in der Seitenleiste nichts. MSTools erkennt die Version jetzt beim Aufbau im Hintergrund so, wie es der Export tut (MSTools-Block, sonst Änderungsdatum, sonst DLL) und zeigt sie an. Die Werkzeugliste selbst wird dabei nicht verändert.
+
 ## v1.106.0 — 2026-12-09
 
 ### Neu

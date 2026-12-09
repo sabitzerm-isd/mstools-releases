@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.104.0 — 2026-12-09
+
+### Neu
+- **Tastenübersicht als ganze Tastatur.** „Tasten einrichten“ hat oben rechts den Umschalter **Liste | Tastatur**. Die Tastatur zeigt die deutsche Anordnung (QWERTZ, ohne Ziffernblock) mit der Belegung jeder Taste in Farbe:
+  - **frei** · **MSTools** · **Werkzeug** (z. B. HiCAD Clipboard) · **HiCAD- oder eigenes Makro**; Umlaute und Sondertasten sind blass, weil HiCAD dort keine Tastenmakros kennt.
+  - Belegte Tasten tragen das Symbol des Befehls. Der Tooltip nennt Titel, Beschreibung und Herkunft, bei fremden Makros die erste Kommentarzeile.
+  - **Klick auf eine Taste** legt einen Befehl darauf oder gibt sie frei. Geänderte Tasten sind rot umrandet, bis „Übernehmen“ gedrückt wird; dabei werden fremde Makros wie bisher nach `sys\MSTools-Tastensicherung` gesichert.
+  - Die gewählte Ansicht bleibt für die HiCAD-Sitzung gemerkt.
+
 ## v1.103.0 — 2026-12-09
 
 ### Geändert

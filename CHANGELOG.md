@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.117.0 — 2026-12-09
+
+### Neu
+- **Seitenleiste: Strg + Mausrad** vergrößert bzw. verkleinert die Werkzeugliste (80–200 %), die Symbole wachsen scharf mit; die Größe wird gemerkt.
+- **Aufklappen wie in HiCAD:** Der Aufklappen-Knopf zeigt „Alle Stufen“, „1 Stufe“, „2 Stufen“ … – je nachdem, wie tief der Baum ist.
+- **Rechtsklick auf eine Gruppenüberschrift:** Aufklappen nach Stufen (so viele, wie es darunter gibt), Zuklappen, Gruppe ausblenden.
+- **Ausblenden für alle Anwender:** Rechtsklick auf ein Werkzeug → „Ausblenden“. Unter Einstellungen → „Ausgeblendete Befehle“ lässt sich jedes einzeln oder alle wieder einblenden.
+- **Große Symbole unten:** links oben auf jeder Kachel der Reifegrad – α Alpha (rot), β Beta (blau), ✓ freigegeben (grün).
+
 ## v1.116.0 — 2026-12-09
 
 ### Geändert

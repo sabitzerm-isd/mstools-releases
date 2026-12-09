@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.105.0 — 2026-12-09
+
+### Geändert
+- **Die Tastatur geht jetzt direkt am Tasten-Symbol unten rechts auf.** Fährt die Maus auf das Symbol, zeigt die Karte die ganze Tastatur mit der Belegung in Farbe (statt der bisherigen Liste). Die Karte bleibt offen, solange die Maus darauf ist.
+  - **Maus auf eine Taste:** Das Feld unter der Tastatur zeigt sofort, was die Taste macht – Befehl, Beschreibung, Herkunft, bei fremden Makros die erste Kommentarzeile.
+  - **Klick auf eine Taste:** Befehl darauf legen oder Taste freigeben – wird sofort gespeichert. Ein fremdes Makro auf der Taste wird vorher nach `sys\MSTools-Tastensicherung` gesichert.
+  - Die Liste „Tasten einrichten“ öffnet weiterhin ein Klick auf das Symbol oder auf den Fußtext der Karte.
+- Auch im Dialog „Tasten einrichten“ zeigt die Tastatur-Ansicht beim Überfahren ein Infofeld statt eines verzögerten Tooltips.
+
 ## v1.104.0 — 2026-12-09
 
 ### Neu

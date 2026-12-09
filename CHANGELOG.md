@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.108.0 — 2026-12-09
+
+### Geändert
+- **„Tasten einrichten“ zeigt die Tastatur immer oben**, die Liste darunter – kein Umschalter mehr. Maus auf eine Taste zeigt im Infofeld, was sie macht; ein Klick legt einen Befehl darauf oder gibt sie frei. Die Liste folgt sofort, gespeichert wird wie bisher mit „Übernehmen“. Das Fenster ist dafür etwas höher.
+- **Tasten-Karte mit Symbolknöpfen** statt Textverweisen: **Einrichten** (öffnet „Tasten einrichten“), **Sichern** und **Laden** – die beiden letzten mit den HiCAD-Symbolen für Speichern und Öffnen.
+
 ## v1.107.0 — 2026-12-09
 
 ### Behoben

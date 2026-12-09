@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.116.0 — 2026-12-09
+
+### Geändert
+- **Moderne Optik im Admin-Fenster „Werkzeuge & Kunden“** (Anwenderwunsch): flache Registerkarten (gewählte blau unterstrichen), flache abgerundete Knöpfe, Hauptaktionen blau gefüllt („Neuere für diesen Kunden hochladen“, Importieren), moderne Eingabefelder, ruhige Tabellen (nur waagrechte Linien, helle Kopfzeile, hellblaue Auswahl), Listen mit blauem Auswahlbalken, Import-Möglichkeiten als Karten. Gilt für alle Registerkarten; was schon einen eigenen Stil hat (z. B. die Werkzeugliste im Export), bleibt unverändert.
+
 ## v1.115.0 — 2026-12-09
 
 ### Geändert

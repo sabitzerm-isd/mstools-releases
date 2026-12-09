@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.118.0 — 2026-12-09
+
+### Behoben
+- **Tasten einrichten – B, E, S in HiCAD 2026 SP1 (3201):** HiCAD liefert auf diesen Buchstaben Makros der Fließbild-Konstruktion mit, die in der 3D-Konstruktion nichts tun. MSTools hielt sie für eigene Makros des Anwenders, schlug die Tasten deshalb nicht vor und ließ sie unbelegt – die Tasten reagierten nicht. Diese HiCAD-Makros gelten jetzt als frei (beim Belegen werden sie wie immer nach sys\MSTools-Tastensicherung gesichert).
+- **Belegung aus anderer HiCAD-Version:** Was in einer anderen HiCAD-Installation schon belegt ist, schlägt der Dialog für eine weitere Version gleich mit Haken auf derselben Taste vor.
+
 ## v1.117.0 — 2026-12-09
 
 ### Neu

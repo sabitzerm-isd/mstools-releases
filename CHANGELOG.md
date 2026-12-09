@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.112.0 — 2026-12-09
+
+### Neu
+- **Entzogene Werkzeuge werden beim Kunden entfernt** (Anwenderwunsch): Nimmt ISD einem Kunden ein Werkzeug aus der Freigabe, entfernt MSTools es bei ihm beim nächsten HiCAD-Start mit Netz – still, ohne Hinweis und ohne zusätzliche Ladezeit (läuft im vorhandenen Lizenzabgleich).
+  - Entfernt wird nur, was beim letzten Abgleich freigegeben war und jetzt fehlt. Eigene Werkzeuge des Anwenders bleiben immer.
+  - Nur mit frisch geladener, gültig signierter Freigabeliste; offline passiert nichts, der Abgleich kommt beim nächsten Start mit Netz.
+  - Nicht bei ISD intern, „alle Werkzeuge“, im Entwicklermodus und auf dem Rechner mit dem Lizenzregister. Ein abgelaufener Testzeitraum blendet weiterhin nur aus.
+  - Der Eintrag verschwindet aus der Werkzeugliste (mit Sicherung); Skript und Dateien werden in allen HiCAD-Installationen nach `%LOCALAPPDATA%\MSTools\entfernt\<Zeit>` verschoben, nicht gelöscht. Dateien, die ein anderes Werkzeug derselben Paketfamilie noch braucht, bleiben.
+
 ## v1.111.0 — 2026-12-09
 
 ### Neu

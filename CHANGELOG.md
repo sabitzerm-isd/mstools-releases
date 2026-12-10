@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.120.0 — 2026-12-10
+
+### Neu
+- **HiCAD-Standardtasten** (Anwenderwunsch): Im Dialog „Tasten einrichten“ öffnet der Knopf „HiCAD-Standardtasten …“ eine eigene Übersicht aller Tasten und Kombinationen, die HiCAD selbst belegt – einzelne Tasten, Funktionstasten, Strg, Umschalt, Maus, Ziffern, Teilestruktur (ICN) – mit Suche und Link zur HiCAD-Hilfe. Grundlage ist die HiCAD-Hilfe „Tastaturbelegung“, ergänzt um C (Punktwolke) und R (Relativ Return) aus der Praxis.
+- Im Infofeld der Tastatur steht zur Taste nur eine knappe Zeile: die HiCAD-Bedeutung der Taste (z. B. D, H, C) und ihre Strg-Kombinationen (z. B. Strg + S: Konstruktion speichern).
+
 ## v1.119.0 — 2026-12-10
 
 ### Geändert

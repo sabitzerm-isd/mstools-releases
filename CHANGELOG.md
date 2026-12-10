@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.119.0 — 2026-12-10
+
+### Geändert
+- **Taste T („Beschriftung erzeugen“) gestrichen** (Anwenderwunsch – altes Makro, das nicht mehr ging). Ein von MSTools geschriebenes T.MAC wird beim nächsten Start nach sys\MSTools-Tastensicherung geräumt, die gemerkte Belegung vergessen.
+- **R ist nicht mehr belegbar:** HiCAD nutzt R bei der Koordinateneingabe für „Relativ Return“. Auf der Tastatur grau, mit Begründung im Tooltip.
+- **Hinweise zu HiCAD-Standardtasten** im Infofeld der Tastatur: **C** fängt bei der Punktauswahl einzelne Punkte in der Punktwolke, **D** sperrt die Ansichten gegen Verschieben.
+
 ## v1.118.0 — 2026-12-09
 
 ### Behoben

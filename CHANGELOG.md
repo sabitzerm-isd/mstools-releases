@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.121.0 — 2026-12-10
+
+### Geändert
+- **Tastatur: neue Farbe „von HiCAD belegt“ (violett).** R und C sind fest von HiCAD belegt (Relativ Return, Einzelpunkte in der Punktwolke) und nicht belegbar – beim Darüberfahren zeigt das Infofeld, wofür HiCAD sie nutzt. D und H (Ansichten sperren, 2D-Hilfslinien) sind violett getönt, bleiben aber belegbar.
+- **Karte am Tasten-Symbol:** vierter Knopf „HiCAD-Tasten“ öffnet die Übersicht aller HiCAD-Standardtasten (bisher nur im Dialog „Tasten einrichten“).
+
 ## v1.120.0 — 2026-12-10
 
 ### Neu

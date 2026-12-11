@@ -1,6 +1,6 @@
 {
   "format": 3,
-  "ausgestellt": "2026-12-10T07:31:59",
+  "ausgestellt": "2026-12-11T22:32:46",
   "salz": "bfa7e5aa9d925eca60fdb20df2e68499",
   "iterationen": 100000,
   "freigaben": [
@@ -71,12 +71,11 @@
     ],
     "84cefe1a7ae1911ae296084bf51227571ae8ac08e490ad6d8bc33821d2dc755f": [],
     "be09023ede2b3b98e77c3d2d144eb3741ca914c39e9236af4090f08f55cee695": [
-      "ms-auflager",
-      "ms-steckanschluss",
       "msdwgexport",
       "msformrohrende",
       "msgl-balkongelaender",
       "msoptimierung",
+      "mspt-podesttreppe",
       "mspunktwolke-aufmass",
       "mspunktwolke-ebene",
       "mspunktwolke-gewoelbe",
@@ -281,6 +280,7 @@
     "msprofil-einbauen",
     "msprofil-konfigurator",
     "mspruefung",
+    "mspt-podesttreppe",
     "msrohrlaser",
     "msstandardtreppe",
     "msstuetzenstoss",

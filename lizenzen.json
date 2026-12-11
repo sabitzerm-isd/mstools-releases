@@ -1,6 +1,6 @@
 {
   "format": 3,
-  "ausgestellt": "2026-12-11T22:35:48",
+  "ausgestellt": "2026-12-11T22:36:41",
   "salz": "bfa7e5aa9d925eca60fdb20df2e68499",
   "iterationen": 100000,
   "freigaben": [
@@ -57,7 +57,6 @@
     "71d23af9ca1a8f1f6f7af195399ea44aae9598239fd5633361992e4bcdf0f75f": [
       "msdwgexport",
       "msformrohrende",
-      "msgl-balkongelaender",
       "mspunktwolke-aufmass",
       "mspunktwolke-ebene",
       "mspunktwolke-gewoelbe",

@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.127.0 — 2026-12-14
+
+### Geändert
+- Lizenzanfrage einfügen: Auswahl, wofür die Freigabe gilt.
+
 ## v1.126.0 — 2026-12-14
 
 ### Neu

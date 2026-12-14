@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.126.0 — 2026-12-14
+
+### Neu
+- **Export – Kunden entfernen:** Knopf 🗑 neben „Bearbeiten …“ (auch Entf-Taste) entfernt den gewählten Eintrag aus der Kundenliste und dem Lizenzregister. Beide Dateien werden vorher gesichert, die Freigaben danach gleich veröffentlicht; die Kundenakte bleibt erhalten.
+
 ## v1.125.0 — 2026-12-14
 
 ### Geändert

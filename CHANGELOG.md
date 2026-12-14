@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.122.0 — 2026-12-14
+
+### Neu
+- **Export: Testversion per Rechtsklick auf die Zeile** (Anwenderwunsch): Kunde links wählen, Rechtsklick auf das Werkzeug → „Als Testversion für diesen Kunden …“ → 1 Woche, 2 Wochen, 1 Monat oder 3 Monate; bei laufendem Test zusätzlich „um 1 Monat verlängern“ und „dauerhaft freigeben“. Das Werkzeug wird dabei angehakt, in der Zeile steht „⏱ bis TT.MM.JJJJ · noch n Tage“ (blau, abgelaufen rot); in der Kunden-Übersicht „Test bis …“. Nach dem Ablauf sieht der Kunde das Werkzeug nicht mehr. Der kleine „⏱“-Knopf in der Zeile bietet dieselben Dauern.
+
 ## v1.121.0 — 2026-12-10
 
 ### Geändert

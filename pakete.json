@@ -475,17 +475,6 @@
     {
       "kunde": "intern",
       "erstellt": "2026-12-09T23:07:06",
-      "datei": "MSTools_intern_Stueckliste.mstools",
-      "url": "https:\/\/github.com\/sabitzerm-isd\/mstools-releases\/releases\/download\/pakete-intern\/MSTools_intern_Stueckliste_20261209-230707.mstools",
-      "tools": 1,
-      "werkzeug": "stueckliste",
-      "titel": "Stückliste",
-      "version": "2026.08.05.1723",
-      "reife": "alpha"
-    },
-    {
-      "kunde": "intern",
-      "erstellt": "2026-12-09T23:07:06",
       "datei": "MSTools_intern_Konstruktionspruefung.mstools",
       "url": "https:\/\/github.com\/sabitzerm-isd\/mstools-releases\/releases\/download\/pakete-intern\/MSTools_intern_Konstruktionspruefung_20261209-230707.mstools",
       "tools": 1,
@@ -494,17 +483,6 @@
       "version": "0.4.19",
       "kommentar": "Neu: Konstruktionspruefung mit Fundliste - Kollisionen (Durchdringung, doppeltes Teil, eingeschlossenes Teil) und stuecklistenrelevante Baugruppen ohne Verwendungsart · Fund anklicken: beteiligte Teile werden in HiCAD ausgewaehlt, die Durchdringung erscheint voruebergehend rot · Teile direkt aus der Liste loeschen, mit Warnung bei referenzierten Teilen und Baugruppen (Zahl der Exemplare) und Hinweis auf Gleichteile · Verschraubungen: mitpruefen, ausnehmen oder nur danach suchen · Pruefumfang: ganze Konstruktion, aktive Baugruppe oder Auswahl · In HiCAD gemessen und berichtigt: jedes Teil wird nur noch einmal eingelesen, Referenzen zaehlen die richtige Zahl der Exemplare · Schneller: wenige lange Pruefabschnitte statt vieler kurzer (jeder Aufruf in HiCAD wartet rund 0,7 s) · Durchdringungen zwischen einem Teil und seinem eigenen Nebenteil werden einem fremden Paar nicht mehr zugerechnet · v0.2: Kollisionspruefung geht jetzt in die ganze Teilestruktur - jeder Volumenkoerper wird einzeln geprueft, auch Nebenteile und Unterteile (vorher wurde ein Teil mit Unterteilen als ein Block behandelt und fast nichts gefunden) · Pruefumfang als Knoepfe mit HiCADs Symbolen: Ganze Konstruktion, Ausgewaehlte Teile, Aktives Teil mit Teilestruktur · Deutliche Fortschrittsanzeige ueber der Liste: Balken, Paar x von n, vergangene Zeit und geschaetzte Restzeit · Gegenprobe mit HiCAD: HiCADs eigene Gesamtpruefung laeuft und wird mit der Fundliste verglichen; was fehlt, erscheint als Nur von HiCAD gemeldet · Alle Durchdringungen werden gemeldet (Melden ab 0 mm?), auch hauchduenne · Einlesen und Auswertung laufen jetzt ueber einen HiCAD-freien Kern; die ganze Kette ist ohne HiCAD an nachgebildeten Teilestrukturen geprueft (jede Durchdringung gefunden und richtig zugeordnet) · Doppelmeldungen werden nur zusammengefasst, wenn belegt ist, dass HiCAD die Unterteile mitrechnet - ein echter Fund geht dabei nie verloren · v0.3: Die Kollisionspruefung rechnet jetzt mit HiCADs eigener Kollisionspruefung - gleiches Ergebnis und gleiche Dauer wie in HiCAD; das Werkzeug ordnet jede Durchdringung den beiden Teilen zu · Ursache der fehlenden Funde behoben: Strukturbaugruppen, Verschraubungen und Normteil-Raster wurden samt Inhalt uebersprungen · Liegt schon ein Ergebnis von HiCADs Kollisionspruefung in der Konstruktion, kann es uebernommen werden (Liste sofort da) oder wird vor dem neuen Lauf entfernt · Umfang als drei Umschalter mit den Symbolen aus Materialbedarf: Konstruktion, Auswahlliste, Baugruppe · Verschraubungen und Anzeigen-ab filtern die Liste sofort, ohne neu zu pruefen; die Speicher-Meldung ist entfernt · Umfang: Normteile mitpruefen als Haken - ohne Haken rechnet HiCAD nur die uebrigen Teile (deutlich weniger Arbeit bei vielen Verschraubungen) · v0.4: Schnellpruefung als neuer Rechenweg (Vorgabe): Das Werkzeug liest die genaue Geometrie der Teile aus HiCAD und rechnet die Kollisionen selbst auf allen Prozessorkernen - mit echtem Fortschritt und jederzeit abbrechbar · HiCAD ist nur noch beim Lesen der Geometrie kurz belegt; HiCADs eigene Kollisionspruefung bleibt als zweiter Rechenweg waehlbar · Neue Spalte Tiefe: groesste Eindringtiefe je Fund; Melden ab Eindringtiefe einstellbar (Vorgabe 0,03 mm), blosse Beruehrungen fallen heraus · Volumen in der Schnellpruefung geschaetzt (?); beim Anklicken rechnet HiCAD das Paar nach, traegt das genaue Volumen ein und bestaetigt den Fund · Teile im Inneren anderer Teile (z. B. Glas im Hohlraum eines Paneels) in der Schnellpruefung ohne Mehraufwand · Gleiche Teile werden nur einmal vernetzt (tausende gleiche Schrauben teilen sich ein Netz)",
       "reife": "beta"
-    },
-    {
-      "kunde": "intern",
-      "erstellt": "2026-12-09T23:07:06",
-      "datei": "MSTools_intern_Attributuebertragung.mstools",
-      "url": "https:\/\/github.com\/sabitzerm-isd\/mstools-releases\/releases\/download\/pakete-intern\/MSTools_intern_Attributuebertragung_20261209-230707.mstools",
-      "tools": 1,
-      "werkzeug": "attributuebertragung",
-      "titel": "Attributübertragung",
-      "version": "2026.08.05.1403",
-      "reife": "alpha"
     },
     {
       "kunde": "intern",
@@ -891,6 +869,28 @@
       "titel": "Podesttreppe",
       "version": "0.1.46",
       "reife": "fertig"
+    },
+    {
+      "kunde": "intern",
+      "erstellt": "2026-12-14T08:42:15",
+      "datei": "MSTools_intern_Stueckliste.mstools",
+      "url": "https:\/\/github.com\/sabitzerm-isd\/mstools-releases\/releases\/download\/pakete-intern\/MSTools_intern_Stueckliste_20261214-084216.mstools",
+      "tools": 1,
+      "werkzeug": "stueckliste",
+      "titel": "Stückliste",
+      "version": "2026.08.05.1723",
+      "reife": "alpha"
+    },
+    {
+      "kunde": "intern",
+      "erstellt": "2026-12-14T08:42:15",
+      "datei": "MSTools_intern_Attributuebertragung.mstools",
+      "url": "https:\/\/github.com\/sabitzerm-isd\/mstools-releases\/releases\/download\/pakete-intern\/MSTools_intern_Attributuebertragung_20261214-084216.mstools",
+      "tools": 1,
+      "werkzeug": "attributuebertragung",
+      "titel": "Attributübertragung",
+      "version": "2026.08.05.1403",
+      "reife": "alpha"
     }
   ],
   "zurueckgezogen": [

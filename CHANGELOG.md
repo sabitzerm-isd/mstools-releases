@@ -1,5 +1,17 @@
 # Changelog
 
+## v1.128.0 — 2026-12-14
+
+### Geändert
+- **Menüs aufgeräumt, keine Funktion entfällt:**
+  - ?-Menü: „Werkzeug anfragen“ und „Fehler oder Vorschlag melden“ sind ein Eintrag „Anfrage oder Rückmeldung senden …“; die Art wählt man im Fenster (drei Kacheln).
+  - Admin: „Werkzeuge & Kunden“, „Lizenzregister“, „Meldungen“ und „Portal-Export“ stehen gesammelt im Zahnrad-Menü unter „Verwaltung ▸“. „Werkzeuge & Kunden“ öffnet beim Reiter „Werkzeuge & Export“.
+  - „Lizenzen verwalten“ ist jetzt der Reiter „Lizenzregister“ im Fenster „Werkzeuge & Kunden“ (mit Signierschlüssel, Speichern und Veröffentlichen).
+  - Einstellungen: Der Reiter „HiCAD-Lizenz“ entfällt (gleich wie „? → Lizenz …“); das Feld „Empfänger für Lizenzanfragen“ steht jetzt unter „Update“ und gilt im Lizenzfenster.
+
+### Behoben
+- Lizenzregister: Speichern verlor die Testzeiträume der Kunden – sie bleiben jetzt erhalten.
+
 ## v1.127.0 — 2026-12-14
 
 ### Geändert

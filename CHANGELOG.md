@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.125.0 — 2026-12-14
+
+### Geändert
+- Kleinere interne Verbesserungen an der Lizenzverwaltung.
+
 ## v1.124.0 — 2026-12-14
 
 ### Behoben

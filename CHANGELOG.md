@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.130.0 — 2026-12-14
+
+### Geändert
+- **Meldungen in MSTools-Optik:** Alle Rückfragen und Hinweise (Ja/Nein, Fehler, Warnungen) erscheinen im MSTools-Stil statt als Windows-Meldung – Kopfleiste mit Symbol, fette Frage, Knöpfe wie in den übrigen Fenstern; der Text lässt sich markieren, Strg+C kopiert die ganze Meldung.
+- **Export, „3. Ziel und Veröffentlichung“:** aufklappbar; zugeklappt zeigt eine Zeile Ordner und GitHub. Fehlt die GitHub-Anmeldung, klappt der Bereich von selbst auf.
+
+### Behoben
+- Kunden-Übersicht: Im Export entfernte oder angelegte Kunden erscheinen beim Wechsel auf den Reiter sofort richtig.
+
 ## v1.129.0 — 2026-12-14
 
 ### Behoben

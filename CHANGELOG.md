@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.129.0 — 2026-12-14
+
+### Behoben
+- **Update-Fenster:** Während des Herunterladens ließ es sich nicht schließen. Jetzt zeigt es den Fortschritt (Prozent und MB), „Abbrechen“ bzw. das X brechen den Download ab; kommen 60 Sekunden keine Daten, endet er mit einer Meldung statt endlos zu warten. Die installierte Version bleibt bei Abbruch unverändert.
+
 ## v1.128.0 — 2026-12-14
 
 ### Geändert

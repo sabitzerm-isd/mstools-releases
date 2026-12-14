@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.124.0 — 2026-12-14
+
+### Behoben
+- **„HiCAD-Tasten“ aus der Tastenkarte:** Das Fenster „HiCAD-Standardtasten“ sprang beim Darüberfahren hinter HiCAD. Es hängt jetzt am HiCAD-Hauptfenster und bleibt vorne; die Karte schließt beim Öffnen.
+- Export, Rechtsklick ohne Admin-Rolle: keine doppelte Trennlinie mehr an der Stelle des ausgeblendeten Test-Eintrags.
+
 ## v1.123.0 — 2026-12-14
 
 ### Geändert

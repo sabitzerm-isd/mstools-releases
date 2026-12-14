@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.123.0 — 2026-12-14
+
+### Geändert
+- **Testversionen vergibt nur der Admin** (Anwenderwunsch): Rechtsklick „Als Testversion für diesen Kunden …“, der ⏱-Knopf zum Setzen und „Neu angehakte nur zum Test“ erscheinen nur in der Admin-Rolle. Andere Rollen sehen einen laufenden Test nur als Anzeige („⏱ bis …“) und können ihn nicht ändern.
+
 ## v1.122.0 — 2026-12-14
 
 ### Neu

@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.131.0 — 2026-12-15
+
+### Geändert
+- Lizenzanfrage: interne Ergänzung des Anfragetexts.
+
 ## v1.130.0 — 2026-12-14
 
 ### Geändert

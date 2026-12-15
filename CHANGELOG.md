@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.135.0 — 2026-12-15
+
+### Geändert
+- **Werkzeuge von GitHub übernehmen:** nur noch ein Fenster – die Auswahl ist die Bestätigung. Die zweite Vorschau erscheint nur noch, wenn es Warnungen gibt; Hinweise zu Katalogdaten stehen in der Statuszeile statt in einem eigenen Fenster.
+- Lizenzanfrage: enthält zusätzlich den Windows-Anmeldenamen; beim Einfügen wird er beim Kunden hinterlegt.
+
 ## v1.134.0 — 2026-12-15
 
 ### Geändert

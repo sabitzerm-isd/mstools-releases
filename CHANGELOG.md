@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.134.0 — 2026-12-15
+
+### Geändert
+- **Export – „⬆ Freigaben veröffentlichen“** steht jetzt rechts unten neben „Exportieren“. Vorher zeigt eine Übersicht (in MSTools-Optik), wer wie viele Werkzeuge bekommt, was neu dazukommt und was entzogen wird; nach dem Veröffentlichen ist der neue Stand die Vergleichsbasis.
+
 ## v1.133.0 — 2026-12-15
 
 ### Behoben

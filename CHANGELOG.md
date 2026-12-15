@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.137.0 — 2026-12-15
+
+### Neu
+- Import-Menü (nur ISD intern): „Von weiteren GitHub-Konten …“ – mehrere Repositories eintragen (öffentlich oder mit Zugriffs-Token), am Rechner verschlüsselt gespeichert; Paketliste aus pakete.json oder den .mstools-Dateien der Releases, Übernehmen wie bei GitHub.
+
 ## v1.136.0 — 2026-12-15
 
 ### Neu

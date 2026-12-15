@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.139.0 — 2026-12-15
+
+### Neu
+- Import-Menü (nur ISD intern): „Lösung aus ZIP installieren …“ – Consulting-Pakete, HiCAD-Ordner und MSTools-Pakete prüfen, Vorschau in einem Fenster, mit Sicherung und Protokoll installieren, Befehle aus werkzeug.json anlegen; „Installierte Lösungen …“ mit Deinstallieren.
+- Consulting-Portal (Test): heruntergeladene ZIP direkt installieren.
+- Export, Rechtsklick (Admin): „Als Portal-Paket (ZIP) speichern …“.
+
 ## v1.138.0 — 2026-12-15
 
 ### Geändert

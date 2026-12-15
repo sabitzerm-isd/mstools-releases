@@ -1,6 +1,6 @@
 {
   "format": 3,
-  "ausgestellt": "2026-12-14T22:34:16",
+  "ausgestellt": "2026-12-15T08:50:24",
   "salz": "bfa7e5aa9d925eca60fdb20df2e68499",
   "iterationen": 100000,
   "freigaben": [
@@ -9,7 +9,8 @@
     "71d23af9ca1a8f1f6f7af195399ea44aae9598239fd5633361992e4bcdf0f75f",
     "be09023ede2b3b98e77c3d2d144eb3741ca914c39e9236af4090f08f55cee695",
     "c022006496ef6c87b18cbae39e617f76bc117bf2fcd102ded908c23a593d477b",
-    "d74af7d1c2dd9acd7153309f3f312749c9ea50138e0fb6c6f784721c3f325dcb"
+    "d74af7d1c2dd9acd7153309f3f312749c9ea50138e0fb6c6f784721c3f325dcb",
+    "df16abcd5242335589be05b492f1a475d05a97c0ca6fc9c6bd371ff3bb50c776"
   ],
   "intern": [
     "d74af7d1c2dd9acd7153309f3f312749c9ea50138e0fb6c6f784721c3f325dcb"
@@ -104,6 +105,38 @@
       "mspunktwolke-zylinder",
       "mstabslot",
       "pdfimport-start"
+    ],
+    "df16abcd5242335589be05b492f1a475d05a97c0ca6fc9c6bd371ff3bb50c776": [
+      "attributuebertragung",
+      "bohrungsanalyse",
+      "glas-als-dxf",
+      "msbk-blechkassette",
+      "msbohrungen",
+      "msdwgexport",
+      "msformrohrende",
+      "msgehrung",
+      "msgittermast",
+      "msgl-balkongelaender",
+      "msoptimierung",
+      "mspruefung",
+      "mspt-podesttreppe",
+      "mspunktwolke-aufmass",
+      "mspunktwolke-auto",
+      "mspunktwolke-ebene",
+      "mspunktwolke-gewoelbe",
+      "mspunktwolke-kante",
+      "mspunktwolke-kontrolle",
+      "mspunktwolke-leitung",
+      "mspunktwolke-profil",
+      "mspunktwolke-stuetze",
+      "mspunktwolke-treppe",
+      "mspunktwolke-wand",
+      "mspunktwolke-zylinder",
+      "msstepexport",
+      "mstabslot",
+      "pdfimport-start",
+      "stueckliste",
+      "wandhandlauf"
     ]
   },
   "pakete": {
@@ -111,7 +144,8 @@
     "6affad76796c6ecad6abd3f1701e173e9fb8a488f074bce682bd3ac84fae992a": "k7033edd4f5",
     "71d23af9ca1a8f1f6f7af195399ea44aae9598239fd5633361992e4bcdf0f75f": "kd1442f24c7",
     "be09023ede2b3b98e77c3d2d144eb3741ca914c39e9236af4090f08f55cee695": "k23f6d47d30",
-    "c022006496ef6c87b18cbae39e617f76bc117bf2fcd102ded908c23a593d477b": "k767ec7e144"
+    "c022006496ef6c87b18cbae39e617f76bc117bf2fcd102ded908c23a593d477b": "k767ec7e144",
+    "df16abcd5242335589be05b492f1a475d05a97c0ca6fc9c6bd371ff3bb50c776": "kaab0494e7c"
   },
   "test": {},
   "internGesperrt": [
@@ -148,6 +182,7 @@
     "msfassade-zv21",
     "msfassade-zv38",
     "msfassadenkonsole",
+    "msfensteranschluss",
     "msgittermast",
     "mshalle",
     "mshalle-1",
@@ -283,6 +318,7 @@
     "msstandardtreppe",
     "msstuetzenstoss",
     "mstreppe",
+    "mstueranschluss",
     "mswh-wandhandlauf",
     "passteil",
     "rasteraufteilung",

@@ -542,17 +542,6 @@
     {
       "kunde": "intern",
       "erstellt": "2026-12-09T23:07:07",
-      "datei": "MSTools_intern_Wandhandlauf.mstools",
-      "url": "https:\/\/github.com\/sabitzerm-isd\/mstools-releases\/releases\/download\/pakete-intern\/MSTools_intern_Wandhandlauf_20261209-230707.mstools",
-      "tools": 1,
-      "werkzeug": "wandhandlauf-2",
-      "titel": "Wandhandlauf",
-      "version": "2026.09.23.2201",
-      "reife": "alpha"
-    },
-    {
-      "kunde": "intern",
-      "erstellt": "2026-12-09T23:07:07",
       "datei": "MSTools_intern_Voest_Tuer_bauen.mstools",
       "url": "https:\/\/github.com\/sabitzerm-isd\/mstools-releases\/releases\/download\/pakete-intern\/MSTools_intern_Voest_Tuer_bauen_20261209-230707.mstools",
       "tools": 1,
@@ -872,9 +861,20 @@
     },
     {
       "kunde": "intern",
-      "erstellt": "2026-12-14T08:42:15",
+      "erstellt": "2026-12-15T08:50:24",
+      "datei": "MSTools_intern_Wandhandlauf.mstools",
+      "url": "https:\/\/github.com\/sabitzerm-isd\/mstools-releases\/releases\/download\/pakete-intern\/MSTools_intern_Wandhandlauf_20261215-085024.mstools",
+      "tools": 1,
+      "werkzeug": "wandhandlauf",
+      "titel": "Wandhandlauf",
+      "version": "2026.09.23.2201",
+      "reife": "alpha"
+    },
+    {
+      "kunde": "intern",
+      "erstellt": "2026-12-15T08:50:24",
       "datei": "MSTools_intern_Stueckliste.mstools",
-      "url": "https:\/\/github.com\/sabitzerm-isd\/mstools-releases\/releases\/download\/pakete-intern\/MSTools_intern_Stueckliste_20261214-084216.mstools",
+      "url": "https:\/\/github.com\/sabitzerm-isd\/mstools-releases\/releases\/download\/pakete-intern\/MSTools_intern_Stueckliste_20261215-085024.mstools",
       "tools": 1,
       "werkzeug": "stueckliste",
       "titel": "Stückliste",
@@ -883,14 +883,25 @@
     },
     {
       "kunde": "intern",
-      "erstellt": "2026-12-14T08:42:15",
+      "erstellt": "2026-12-15T08:50:24",
       "datei": "MSTools_intern_Attributuebertragung.mstools",
-      "url": "https:\/\/github.com\/sabitzerm-isd\/mstools-releases\/releases\/download\/pakete-intern\/MSTools_intern_Attributuebertragung_20261214-084216.mstools",
+      "url": "https:\/\/github.com\/sabitzerm-isd\/mstools-releases\/releases\/download\/pakete-intern\/MSTools_intern_Attributuebertragung_20261215-085024.mstools",
       "tools": 1,
       "werkzeug": "attributuebertragung",
       "titel": "Attributübertragung",
       "version": "2026.08.05.1403",
       "reife": "alpha"
+    },
+    {
+      "kunde": "intern",
+      "erstellt": "2026-12-15T08:50:24",
+      "datei": "MSTools_intern_Blechkassette.mstools",
+      "url": "https:\/\/github.com\/sabitzerm-isd\/mstools-releases\/releases\/download\/pakete-intern\/MSTools_intern_Blechkassette_20261215-085024.mstools",
+      "tools": 1,
+      "werkzeug": "msbk-blechkassette",
+      "titel": "Blechkassette",
+      "version": "0.1.2",
+      "reife": "fertig"
     }
   ],
   "zurueckgezogen": [

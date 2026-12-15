@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.132.0 — 2026-12-15
+
+### Geändert
+- Paket-Updates: interne Ergänzung bei der Zuordnung der Pakete.
+
 ## v1.131.0 — 2026-12-15
 
 ### Geändert

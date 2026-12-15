@@ -1,10 +1,11 @@
 {
   "format": 3,
-  "ausgestellt": "2026-12-15T09:25:31",
+  "ausgestellt": "2026-12-15T15:59:09",
   "salz": "bfa7e5aa9d925eca60fdb20df2e68499",
   "iterationen": 100000,
   "freigaben": [
     "14649c1d97a4cd0ea5c1a70072b09e3b4a821a517917f272fbf0e769bb964ea3",
+    "3beb5583708ba0ea15f5a7d610c36097643198c747fe1d12740d7f501a8acd1b",
     "6affad76796c6ecad6abd3f1701e173e9fb8a488f074bce682bd3ac84fae992a",
     "71d23af9ca1a8f1f6f7af195399ea44aae9598239fd5633361992e4bcdf0f75f",
     "be09023ede2b3b98e77c3d2d144eb3741ca914c39e9236af4090f08f55cee695",
@@ -13,6 +14,7 @@
     "df16abcd5242335589be05b492f1a475d05a97c0ca6fc9c6bd371ff3bb50c776"
   ],
   "intern": [
+    "3beb5583708ba0ea15f5a7d610c36097643198c747fe1d12740d7f501a8acd1b",
     "d74af7d1c2dd9acd7153309f3f312749c9ea50138e0fb6c6f784721c3f325dcb"
   ],
   "werkzeuge": {

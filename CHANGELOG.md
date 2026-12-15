@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.138.0 — 2026-12-15
+
+### Geändert
+- Seitenleiste: zeitlich begrenzter Messetitel für ISD intern (bis 15.01.2027), danach wieder „MSTools“.
+
 ## v1.137.0 — 2026-12-15
 
 ### Neu

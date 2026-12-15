@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.133.0 — 2026-12-15
+
+### Behoben
+- Export: Bei bestimmten internen Einträgen wurde das Abwählen von Werkzeugen nicht gespeichert – jetzt schon.
+
 ## v1.132.0 — 2026-12-15
 
 ### Geändert

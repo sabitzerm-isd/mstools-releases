@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.136.0 — 2026-12-15
+
+### Neu
+- Import-Menü (nur ISD intern): „Aus dem Consulting-Portal (Test) …“ – Portal im eigenen Fenster, Anmeldung mit dem eigenen Zugang, HiCAD bleibt nebenbei bedienbar; Downloads landen im Ordner „portal-downloads“.
+
 ## v1.135.0 — 2026-12-15
 
 ### Geändert

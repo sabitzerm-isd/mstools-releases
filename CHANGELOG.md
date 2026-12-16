@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.150.0 — 2026-12-16
+
+### Geändert
+- **Update direkt am Werkzeug:** Wer ein Werkzeug anklickt, für das es eine neuere Version gibt (Zeile rot hinterlegt, „⬆ Version“), bekommt die Frage „Neuere Version verfügbar“: „Jetzt aktualisieren“ installiert sie sofort, „Diese Version starten“ startet die vorhandene.
+
 ## v1.149.0 — 2026-12-16
 
 ### Geändert

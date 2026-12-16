@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.141.0 — 2026-12-16
+
+### Neu
+- **Status für alle sichtbar:** Eine Statusänderung (Alpha, Beta, freigegeben) wird vorgemerkt und mit „Freigaben veröffentlichen“ in die GitHub-Paketliste geschrieben – Kollegen und Kunden sehen sie ab dem nächsten HiCAD-Start, ohne neu zu installieren.
+- Export, Rechtsklick auf eine Gruppe: „Status der ganzen Gruppe“ (Alpha, Beta, freigegeben); Werkzeuge mit Status im Skriptkopf bleiben unverändert.
+
 ## v1.140.0 — 2026-12-16
 
 ### Geändert

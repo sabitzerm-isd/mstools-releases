@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.152.0 — 2026-12-16
+
+### Behoben
+- **„Neuere auf GitHub“ wollte zu viel hochladen:** Werkzeuge ohne Versionsnummer in der Werkzeugliste galten als „geändert“ und wären mit hochgeladen worden. Sie zählen jetzt als aktuell; hochgeladen wird nur, was hier nachweislich eine höhere Version hat als auf GitHub.
+
 ## v1.151.0 — 2026-12-16
 
 ### Geändert

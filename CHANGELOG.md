@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.157.0 — 2026-12-16
+
+### Geändert
+- **Neues Logo auch in HiCAD 2026:** Seitenleiste und Werkzeugkasten zeigen in jeder HiCAD-Version das neue Würfel-Logo.
+- **Titelleiste nahtlos:** In „Werkzeuge & Kunden“ hat die Windows-Titelleiste (samt Rand) genau die Farbe des Fensterkopfs.
+
 ## v1.156.0 — 2026-12-16
 
 ### Geändert

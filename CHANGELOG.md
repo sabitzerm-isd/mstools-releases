@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.158.0 — 2026-12-16
+
+### Geändert
+- **„Werkzeuge & Kunden“ im ISD-Group-Stil (Schritt 2):** Auch Kunden-Übersicht, HiCAD-Versionen, Importieren, Kundendaten und Lizenzregister sind jetzt dunkel – Tabellen, Eingabefelder, Kennwortfelder, Auswahllisten, Statusmarken und Rechtsklick-Menüs (mit Untermenüs) passen dazu. Außerhalb dieses Fensters (z. B. Tools Manager, Seitenleiste) bleibt alles wie bisher.
+
 ## v1.157.0 — 2026-12-16
 
 ### Geändert

@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.153.0 — 2026-12-16
+
+### Geändert
+- **Testfreigaben für ein paar Tage:** Zeiträume ab 1 Tag (1, 2, 3 Tage, 1 Woche, 2 Wochen, 1 Monat, 3 Monate) oder „Bis Datum …“ – je Werkzeug über die Spalte „Test“, für eine ganze Gruppe per Rechtsklick. Abgelaufene Tests verschwinden beim nächsten HiCAD-Start.
+- **Export-Dialog übersichtlicher:** Links unten „Neue Haken gelten: dauerhaft / zum Testen für …“ und die Liste der laufenden Tests. Alle Aktionen unten in einer Leiste: „⬆ Neuere auf GitHub (n)“, „⬆ Freigaben veröffentlichen (n offene Änderungen)“, „Exportieren“.
+- **Nicht vergessen:** Beim Schließen mit unveröffentlichten Freigaben fragt der Dialog „Jetzt veröffentlichen?“.
+
 ## v1.152.0 — 2026-12-16
 
 ### Behoben

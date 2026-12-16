@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.143.0 — 2026-12-16
+
+### Geändert
+- **Tasten einrichten** kommt nur noch ein einziges Mal von selbst (erster Start). Danach – auch bei neuen Werkzeugtasten nach einem Update – nur noch über das Tastensymbol unten rechts.
+
 ## v1.142.0 — 2026-12-16
 
 ### Neu

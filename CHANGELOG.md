@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.159.0 — 2026-12-16
+
+### Geändert
+- **Auch die Fenster aus „Werkzeuge & Kunden“ im ISD-Group-Stil:** Rückfragen und Meldungen (z. B. „Freigaben veröffentlichen?“, „Neuere auf GitHub aktualisieren“, „Änderungen speichern?“), „Werkzeuge freigeben“, die Freigaben-Übersicht und die Kundenverwaltung samt Kennwort- und Outlook-Fenstern – mit dunkler Titelleiste.
+- **Neues HiCAD-Logo als Fenstersymbol:** Alle MSTools-Fenster zeigen in der Titelleiste und Taskleiste den neuen Würfel – auch in HiCAD 2026.
+
 ## v1.158.0 — 2026-12-16
 
 ### Geändert

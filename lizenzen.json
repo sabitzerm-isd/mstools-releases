@@ -1,6 +1,6 @@
 {
   "format": 3,
-  "ausgestellt": "2026-12-16T14:11:09",
+  "ausgestellt": "2026-12-16T14:11:27",
   "salz": "bfa7e5aa9d925eca60fdb20df2e68499",
   "iterationen": 100000,
   "freigaben": [
@@ -372,6 +372,7 @@
     "msprofil-einbauen",
     "msprofil-konfigurator",
     "mspruefung",
+    "mspt-podesttreppe",
     "msrohrlaser",
     "msstandardtreppe",
     "msstuetzenstoss",

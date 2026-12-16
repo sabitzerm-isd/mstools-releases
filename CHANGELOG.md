@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.148.0 — 2026-12-16
+
+### Geändert
+- **Kundenordner ohne Namen:** Die Ordner unter „Kunden“ heißen in Seitenleiste, HiCAD-Menü, Werkzeugkasten und Export für alle außer dem Admin der Reihe nach „Kunde A“, „Kunde B“ … (englisch „Customer A“ …). Der Admin sieht die echten Namen; „Ansicht als …“ zeigt die getarnte Fassung.
+
 ## v1.147.0 — 2026-12-16
 
 ### Geändert

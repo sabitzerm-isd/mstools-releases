@@ -346,18 +346,6 @@
     },
     {
       "kunde": "intern",
-      "erstellt": "2026-11-18T14:45:55",
-      "datei": "MSTools_intern_Estrichwinkel.mstools",
-      "url": "https:\/\/github.com\/sabitzerm-isd\/mstools-releases\/releases\/download\/pakete-intern\/MSTools_intern_Estrichwinkel_20261118-144555.mstools",
-      "tools": 1,
-      "werkzeug": "mslg-estrichwinkel",
-      "titel": "Estrichwinkel",
-      "version": "0.1.0",
-      "kommentar": "Erste Fassung: Holzhandlauf mit Nut, Zukaufhalter mit Nebenteilen, Einklebekonsole mit Flachstahl",
-      "reife": "alpha"
-    },
-    {
-      "kunde": "intern",
       "erstellt": "2026-11-20T08:10:48",
       "datei": "MSTools_intern_STEP-Export.mstools",
       "url": "https:\/\/github.com\/sabitzerm-isd\/mstools-releases\/releases\/download\/pakete-intern\/MSTools_intern_STEP-Export_20261120-081050.mstools",
@@ -1335,6 +1323,18 @@
       "titel": "Türanschluss",
       "version": "0.1.325",
       "kommentar": "Erste Testversion Türanschluss: Anschlusstypen T-D001 bis T-D009 an Türrahmen und Schwelle (auch ohne Schwellenprofil) oder Skizze, Bildauswahl je Seite, Ecken (unten läuft die Schwelle durch), Änderung per Doppelklick – noch nicht in HiCAD geprüft",
+      "reife": "alpha"
+    },
+    {
+      "kunde": "intern",
+      "erstellt": "2026-12-16T17:12:22",
+      "datei": "MSTools_intern_Estrichwinkel.mstools",
+      "url": "https:\/\/github.com\/sabitzerm-isd\/mstools-releases\/releases\/download\/pakete-intern\/MSTools_intern_Estrichwinkel_20261216-171222.mstools",
+      "tools": 1,
+      "werkzeug": "mslg-estrichwinkel",
+      "titel": "Estrichwinkel",
+      "version": "0.3.0",
+      "kommentar": "Erste Fassung: Holzhandlauf mit Nut, Zukaufhalter mit Nebenteilen, Einklebekonsole mit Flachstahl",
       "reife": "alpha"
     }
   ]

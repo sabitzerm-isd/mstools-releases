@@ -215,7 +215,7 @@
       "werkzeug": "ms-auflager",
       "titel": "Auflager",
       "version": "2026.11.10.0824",
-      "reife": "fertig"
+      "reife": "beta"
     },
     {
       "kunde": "intern",
@@ -249,7 +249,7 @@
       "werkzeug": "ms-steckanschluss",
       "titel": "Steckanschluss",
       "version": "2026.11.10.0824",
-      "reife": "fertig"
+      "reife": "beta"
     },
     {
       "kunde": "intern",
@@ -424,7 +424,7 @@
       "werkzeug": "msgl-balkongelaender",
       "titel": "Balkongeländer",
       "version": "0.1.17",
-      "reife": "fertig"
+      "reife": "beta"
     },
     {
       "kunde": "intern",
@@ -613,7 +613,7 @@
       "werkzeug": "msbohrungen",
       "titel": "Teile ändern",
       "version": "1.3",
-      "reife": "fertig"
+      "reife": "beta"
     },
     {
       "kunde": "intern",
@@ -635,7 +635,7 @@
       "werkzeug": "msbk-blechkassette",
       "titel": "Blechkassette",
       "version": "0.1.2",
-      "reife": "fertig"
+      "reife": "beta"
     },
     {
       "kunde": "intern",
@@ -989,7 +989,7 @@
       "titel": "Profil-Konfigurator",
       "version": "0.2.208",
       "kommentar": "\"Profile belegen\": Glasdicken zwischen den Tabellenwerten (z. B. 27 mm) bauen mit den Teilen der naechstgroesseren Dicke - Pfosten und Riegel liegen an derselben Scheibe gleich tief · \"Profile belegen\": jede Profilkombination baut mit dem Glas der Fassade - Innendichtung und Isolator folgen dem Glas, Andruckprofil und Deckschale bleiben; Duennglas ohne Isolator · \"Profile belegen\": Auswahl der Profilkombination ohne den Konfigurator dahinter - uebernehmen oder Doppelklick genuegt; je Reihe eine Kachel statt einer je Glasdicke · \"Profile belegen\": Kombination bearbeiten - Teile im Konfigurator tauschen, \"Uebernehmen und zurueck\" speichert als neue Variante oder ueberschreibt · Eingebaute Profilkombination traegt im Namen das Glas, fuer das gebaut wurde · Profilbaum im Konfigurator blieb leer, wenn vorher \"Profile belegen\" gerechnet hatte · Profilkombination einbauen deutlich schneller: Figuren werden nur noch geschrieben, wenn sie fehlen oder sich geaendert haben · Vorkonfektionierte Andruckprofile (Schueco 477620, 477640, 477680, 477700): Metallprofil und Dichtungen tragen je ihren Werkstoff, die Warnung \"Fehlender Materialeintrag\" entfaellt · Warnung \"Fehlender Materialeintrag\": schneller erkannt, erst Haken \"Warnung nicht mehr ausgeben\", dann OK statt Schliessen · Protokoll: Zeiten je eingebauter Profilkombination (Figuren, Variante, Teil, Warnfenster) · Warnung \"Fehlender Materialeintrag\": der Haken \"Warnung nicht mehr ausgeben\" wird beim ersten Mal gesetzt · Glaskante an Isolatoren mit Lippen genauer · \"Profile belegen\": Profile richten sich nach der Glasstaerke der Fassade · Glas ragt nicht mehr in die Lippen der Schueco-SI-Isolatoren · \"Profile belegen\": Wahl kommt in die richtige Zeile, Liste zeigt nur die Serie der Zeile · Schueco Duennglas ohne Isolator: Andruckprofil und Deckschale mittig ueber dem Schraubkanal · \"Profile belegen\": Liste der Profilkombinationen gefiltert auf Art und Serie, \"In 'Profile belegen' uebernehmen\" statt Einbaudialog · \"Profile belegen\": aus dem Dialog in den Konfigurator wechseln, die gewaehlte Kombination kommt beim Schliessen zurueck · Schnittstelle fuer das Fassadenraster: \"Profile belegen\" baut Profilkombinationen ohne Dialog ein · Alle Fenster des Werkzeugs tragen das HiCAD-Logo in der Titelzeile · Exportieren und Importieren: Profile und Profilkombinationen als eine Datei an Kollegen weitergeben · Profilkombination: Knoepfe unten heissen \"Speichern und schliessen\" und \"Speichern\" statt OK und Uebernehmen · Tragprofil und einteilige Profile werden ein Teil ohne Unterteil, Glaspunkte direkt am Tragprofil · Katalogprofile als FGA stehen direkt in der Liste, die Geometrie kommt live aus der Figur · Einbau der Profilkombination wahlweise mit Struktur Innen\/Mitte\/Aussen, in einer Baugruppe oder als ein Profil · Bearbeiten: Aenderungen ueber den Einbaudialog uebernehmen, keine Ueberschreiben-Frage mehr · Masse in der Grafik der Profilkombination: Ansichtsbreite und Hoehen · Einbau scheitert nicht mehr an langen Kombinationsnamen (Pfad zu lang) · Werkstoff \"Leichtmetall\" wird im Katalog gefunden · Kombinationen in der Uebersicht loeschen (mit Sicherung) · Knopf \"Profilkombination einbauen\" auffaellig · Dichtungen mit Fahne werden erkannt und richtig gedreht · Lange Meldungen im Einbaufenster als Tooltip · Rotes X in der Schrittliste entfernt einzelne Profile · Raico-Aussendichtung 011070 aus dem Katalog im Bestand, Vorschlag bei allen Raico-Systemen · Glaskante bei Raico laut Katalog (Glaseinstand), Beschriftung rechts breiter · Raico-Systeme fuer Stahl (S-I, FS-I), Holz (H-I, H-V), Brandschutz und Glasdach · Ankerregeln mit Wegweiser, Trefferzahl je Formbezug, Vorschlag und Anleitung · Profilattribute (auch Teilart) rechts aendern und im Bestand speichern · Knopf \"Leeren\" fuer die Profilkombination · Skizzen aus HiCAD uebernehmen repariert; Polygondichtungen richtig gedreht · Raico THERM+ A-I und A-V (auch Brandschutz) nach Katalog: Aussendichtung, Ausfuehrungen, Schrauben · Einteilige Innendichtung wird nicht mehr links und rechts doppelt gesetzt · Hersteller-Filter ueber dem System; Raico THERM+ A-I 50\/56 als System · Gewaehltes Teil zeigt alle Profilangaben und die Systemregeln · Zoom bleibt beim Aendern stehen, bis Einpassen geklickt wird · Raico-Innendichtung 50\/26 richtig gedreht · Profile liegen direkt in Innen \/ Mitte \/ Aussen, ohne eigene Baugruppe je Profil · Variante der eingebauten Profilkombination im Aendern-Fenster tauschen · Glas aussen buendig, Glasfalzverkleinerung wird angezeigt · Beim Oeffnen steht der letzte Stand da · Baugruppennamen: Artikelnummer und Teilart · Rueckfrage, bevor Teile aus der Zeichnung geloescht werden",
-      "reife": "fertig"
+      "reife": "beta"
     },
     {
       "kunde": "intern",
@@ -1001,7 +1001,7 @@
       "titel": "Profil einbauen",
       "version": "0.2.208",
       "kommentar": "\"Profile belegen\": Glasdicken zwischen den Tabellenwerten (z. B. 27 mm) bauen mit den Teilen der naechstgroesseren Dicke - Pfosten und Riegel liegen an derselben Scheibe gleich tief · \"Profile belegen\": jede Profilkombination baut mit dem Glas der Fassade - Innendichtung und Isolator folgen dem Glas, Andruckprofil und Deckschale bleiben; Duennglas ohne Isolator · \"Profile belegen\": Auswahl der Profilkombination ohne den Konfigurator dahinter - uebernehmen oder Doppelklick genuegt; je Reihe eine Kachel statt einer je Glasdicke · \"Profile belegen\": Kombination bearbeiten - Teile im Konfigurator tauschen, \"Uebernehmen und zurueck\" speichert als neue Variante oder ueberschreibt · Eingebaute Profilkombination traegt im Namen das Glas, fuer das gebaut wurde · Profilbaum im Konfigurator blieb leer, wenn vorher \"Profile belegen\" gerechnet hatte · Profilkombination einbauen deutlich schneller: Figuren werden nur noch geschrieben, wenn sie fehlen oder sich geaendert haben · Vorkonfektionierte Andruckprofile (Schueco 477620, 477640, 477680, 477700): Metallprofil und Dichtungen tragen je ihren Werkstoff, die Warnung \"Fehlender Materialeintrag\" entfaellt · Warnung \"Fehlender Materialeintrag\": schneller erkannt, erst Haken \"Warnung nicht mehr ausgeben\", dann OK statt Schliessen · Protokoll: Zeiten je eingebauter Profilkombination (Figuren, Variante, Teil, Warnfenster) · Warnung \"Fehlender Materialeintrag\": der Haken \"Warnung nicht mehr ausgeben\" wird beim ersten Mal gesetzt · Glaskante an Isolatoren mit Lippen genauer · \"Profile belegen\": Profile richten sich nach der Glasstaerke der Fassade · Glas ragt nicht mehr in die Lippen der Schueco-SI-Isolatoren · \"Profile belegen\": Wahl kommt in die richtige Zeile, Liste zeigt nur die Serie der Zeile · Schueco Duennglas ohne Isolator: Andruckprofil und Deckschale mittig ueber dem Schraubkanal · \"Profile belegen\": Liste der Profilkombinationen gefiltert auf Art und Serie, \"In 'Profile belegen' uebernehmen\" statt Einbaudialog · \"Profile belegen\": aus dem Dialog in den Konfigurator wechseln, die gewaehlte Kombination kommt beim Schliessen zurueck · Schnittstelle fuer das Fassadenraster: \"Profile belegen\" baut Profilkombinationen ohne Dialog ein · Alle Fenster des Werkzeugs tragen das HiCAD-Logo in der Titelzeile · Exportieren und Importieren: Profile und Profilkombinationen als eine Datei an Kollegen weitergeben · Profilkombination: Knoepfe unten heissen \"Speichern und schliessen\" und \"Speichern\" statt OK und Uebernehmen · Tragprofil und einteilige Profile werden ein Teil ohne Unterteil, Glaspunkte direkt am Tragprofil · Katalogprofile als FGA stehen direkt in der Liste, die Geometrie kommt live aus der Figur · Einbau der Profilkombination wahlweise mit Struktur Innen\/Mitte\/Aussen, in einer Baugruppe oder als ein Profil · Bearbeiten: Aenderungen ueber den Einbaudialog uebernehmen, keine Ueberschreiben-Frage mehr · Masse in der Grafik der Profilkombination: Ansichtsbreite und Hoehen · Einbau scheitert nicht mehr an langen Kombinationsnamen (Pfad zu lang) · Werkstoff \"Leichtmetall\" wird im Katalog gefunden · Kombinationen in der Uebersicht loeschen (mit Sicherung) · Knopf \"Profilkombination einbauen\" auffaellig · Dichtungen mit Fahne werden erkannt und richtig gedreht · Lange Meldungen im Einbaufenster als Tooltip · Rotes X in der Schrittliste entfernt einzelne Profile · Raico-Aussendichtung 011070 aus dem Katalog im Bestand, Vorschlag bei allen Raico-Systemen · Glaskante bei Raico laut Katalog (Glaseinstand), Beschriftung rechts breiter · Raico-Systeme fuer Stahl (S-I, FS-I), Holz (H-I, H-V), Brandschutz und Glasdach · Ankerregeln mit Wegweiser, Trefferzahl je Formbezug, Vorschlag und Anleitung · Profilattribute (auch Teilart) rechts aendern und im Bestand speichern · Knopf \"Leeren\" fuer die Profilkombination · Skizzen aus HiCAD uebernehmen repariert; Polygondichtungen richtig gedreht · Raico THERM+ A-I und A-V (auch Brandschutz) nach Katalog: Aussendichtung, Ausfuehrungen, Schrauben · Einteilige Innendichtung wird nicht mehr links und rechts doppelt gesetzt · Hersteller-Filter ueber dem System; Raico THERM+ A-I 50\/56 als System · Gewaehltes Teil zeigt alle Profilangaben und die Systemregeln · Zoom bleibt beim Aendern stehen, bis Einpassen geklickt wird · Raico-Innendichtung 50\/26 richtig gedreht · Profile liegen direkt in Innen \/ Mitte \/ Aussen, ohne eigene Baugruppe je Profil · Variante der eingebauten Profilkombination im Aendern-Fenster tauschen · Glas aussen buendig, Glasfalzverkleinerung wird angezeigt · Beim Oeffnen steht der letzte Stand da · Baugruppennamen: Artikelnummer und Teilart · Rueckfrage, bevor Teile aus der Zeichnung geloescht werden",
-      "reife": "fertig"
+      "reife": "beta"
     },
     {
       "kunde": "intern",
@@ -1078,7 +1078,7 @@
       "werkzeug": "msef-elementfassade",
       "titel": "Elementfassade",
       "version": "0.7.3",
-      "reife": "fertig"
+      "reife": "beta"
     },
     {
       "kunde": "intern",
@@ -1090,7 +1090,7 @@
       "titel": "Fensteranschluss",
       "version": "0.1.150",
       "kommentar": "Erste Testversion: Anschlusstypen FE-D001, FE-D002, FE-D004 an Rahmenprofilen oder Skizze, Bildauswahl je Seite, Ecken Gehrung\/Stoß, Änderung per Doppelklick",
-      "reife": "fertig"
+      "reife": "beta"
     },
     {
       "kunde": "intern",
@@ -1102,7 +1102,7 @@
       "titel": "Türanschluss",
       "version": "0.1.150",
       "kommentar": "Erste Testversion Türanschluss: Anschlusstypen T-D001 bis T-D009 an Türrahmen und Schwelle (auch ohne Schwellenprofil) oder Skizze, Bildauswahl je Seite, Ecken (unten läuft die Schwelle durch), Änderung per Doppelklick – noch nicht in HiCAD geprüft",
-      "reife": "fertig"
+      "reife": "beta"
     },
     {
       "kunde": "intern",
@@ -1202,7 +1202,7 @@
       "werkzeug": "mspunktwolke-ebene",
       "titel": "Ebene erkennen",
       "version": "0.2.294",
-      "reife": "fertig"
+      "reife": "beta"
     },
     {
       "kunde": "intern",
@@ -1213,7 +1213,7 @@
       "werkzeug": "mspunktwolke-zylinder",
       "titel": "Zylinder erkennen",
       "version": "0.2.294",
-      "reife": "fertig"
+      "reife": "beta"
     },
     {
       "kunde": "intern",
@@ -1224,7 +1224,7 @@
       "werkzeug": "mspunktwolke-wand",
       "titel": "Wand aus Punktwolke",
       "version": "0.2.294",
-      "reife": "fertig"
+      "reife": "beta"
     },
     {
       "kunde": "intern",
@@ -1235,7 +1235,7 @@
       "werkzeug": "mspunktwolke-leitung",
       "titel": "Rohrleitung erkennen",
       "version": "0.2.294",
-      "reife": "fertig"
+      "reife": "beta"
     },
     {
       "kunde": "intern",
@@ -1246,7 +1246,7 @@
       "werkzeug": "mspunktwolke-kante",
       "titel": "Kante aus Punktwolke",
       "version": "0.2.294",
-      "reife": "fertig"
+      "reife": "beta"
     },
     {
       "kunde": "intern",
@@ -1257,7 +1257,7 @@
       "werkzeug": "mspunktwolke-treppe",
       "titel": "Treppe aus Punktwolke",
       "version": "0.2.294",
-      "reife": "fertig"
+      "reife": "beta"
     },
     {
       "kunde": "intern",
@@ -1268,7 +1268,7 @@
       "werkzeug": "mspunktwolke-stuetze",
       "titel": "Stütze\/Unterzug aus Punktwolke",
       "version": "0.2.294",
-      "reife": "fertig"
+      "reife": "beta"
     },
     {
       "kunde": "intern",
@@ -1279,7 +1279,7 @@
       "werkzeug": "mspunktwolke-aufmass",
       "titel": "Aufmaß aus Punktwolke",
       "version": "0.2.294",
-      "reife": "fertig"
+      "reife": "beta"
     },
     {
       "kunde": "intern",
@@ -1290,7 +1290,7 @@
       "werkzeug": "mspunktwolke-gewoelbe",
       "titel": "Gewölbe aus Punktwolke",
       "version": "0.2.294",
-      "reife": "fertig"
+      "reife": "beta"
     },
     {
       "kunde": "intern",
@@ -1301,7 +1301,7 @@
       "werkzeug": "mspunktwolke-profil",
       "titel": "Stahlprofil aus Punktwolke",
       "version": "0.2.294",
-      "reife": "fertig"
+      "reife": "beta"
     },
     {
       "kunde": "intern",
@@ -1312,7 +1312,7 @@
       "werkzeug": "mspunktwolke-auto",
       "titel": "Punktwolke nachbauen",
       "version": "0.2.294",
-      "reife": "fertig"
+      "reife": "beta"
     },
     {
       "kunde": "intern",
@@ -1323,7 +1323,7 @@
       "werkzeug": "mspunktwolke-kontrolle",
       "titel": "Punktwolke Kontrolle",
       "version": "0.2.294",
-      "reife": "fertig"
+      "reife": "beta"
     }
   ]
 }

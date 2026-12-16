@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.144.0 — 2026-12-16
+
+### Geändert
+- **Export – Schutz vor versehentlichem Abhaken:** Ein Gruppen-Häkchen bzw. „Keine“, das mehr als ein angehaktes Werkzeug abwählen würde, fragt vorher nach (Vorgabe „Nein“). „↶ Rückgängig“ (auch Strg+Z) stellt die Häkchen vor der letzten Massenänderung wieder her.
+- Lizenzregister: vor jedem Überschreiben wird höchstens alle 2 Minuten ein Stand in „register-staende“ abgelegt (die letzten 100 bleiben).
+
 ## v1.143.0 — 2026-12-16
 
 ### Geändert

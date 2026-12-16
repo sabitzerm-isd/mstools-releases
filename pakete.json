@@ -1045,7 +1045,7 @@
       "titel": "Fensteranschluss",
       "version": "0.1.150",
       "kommentar": "Erste Testversion: Anschlusstypen FE-D001, FE-D002, FE-D004 an Rahmenprofilen oder Skizze, Bildauswahl je Seite, Ecken Gehrung\/Stoß, Änderung per Doppelklick",
-      "reife": "beta"
+      "reife": "alpha"
     },
     {
       "kunde": "intern",
@@ -1057,7 +1057,7 @@
       "titel": "Türanschluss",
       "version": "0.1.150",
       "kommentar": "Erste Testversion Türanschluss: Anschlusstypen T-D001 bis T-D009 an Türrahmen und Schwelle (auch ohne Schwellenprofil) oder Skizze, Bildauswahl je Seite, Ecken (unten läuft die Schwelle durch), Änderung per Doppelklick – noch nicht in HiCAD geprüft",
-      "reife": "beta"
+      "reife": "alpha"
     },
     {
       "kunde": "intern",

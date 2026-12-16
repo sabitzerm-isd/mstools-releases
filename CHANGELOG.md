@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.155.0 — 2026-12-16
+
+### Behoben
+- **Update-Dialog:** Die Animationen (drehender Ring, Lauflicht im Balken) stoppen nach dem Download und beim Schließen vollständig – keine Rechenzeit im Leerlauf.
+
 ## v1.154.0 — 2026-12-16
 
 ### Geändert

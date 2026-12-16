@@ -1,6 +1,6 @@
 {
   "format": 3,
-  "ausgestellt": "2026-12-16T14:55:42",
+  "ausgestellt": "2026-12-16T15:17:38",
   "salz": "bfa7e5aa9d925eca60fdb20df2e68499",
   "iterationen": 100000,
   "freigaben": [
@@ -84,6 +84,7 @@
       "attributuebertragung",
       "bohrungsanalyse",
       "glas-als-dxf",
+      "glasgelaender-konfigurator",
       "msbk-blechkassette",
       "msbohrungen",
       "msdwgexport",

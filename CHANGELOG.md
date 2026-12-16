@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.149.0 — 2026-12-16
+
+### Geändert
+- **Werkzeug-Updates ohne Umweg:** In der Meldung „… Updates verfügbar“ lädt und installiert „Jetzt übernehmen“ alle aufgelisteten Werkzeuge sofort. Die zweite Liste („Von GitHub übernehmen“) öffnet sich dabei nicht mehr; sie bleibt über ? ▾ erreichbar.
+
 ## v1.148.0 — 2026-12-16
 
 ### Geändert

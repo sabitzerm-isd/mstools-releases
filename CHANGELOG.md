@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.147.0 — 2026-12-16
+
+### Geändert
+- **„Von GitHub übernehmen“ verständlicher:** Status „Neu für dich“, „Update“, „✔ Aktuell“, „Deine ist neuer“ statt „neu/neuer/gleich/älter“, mit Erklärung beim Darüberfahren. Oben steht z. B. „33 Werkzeuge verfügbar: 9 neu für dich, 2 Updates, 22 schon aktuell“. Spalte „Version GitHub“ heißt jetzt „Verfügbar“.
+
 ## v1.146.0 — 2026-12-16
 
 ### Behoben

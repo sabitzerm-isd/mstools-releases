@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.154.0 — 2026-12-16
+
+### Geändert
+- **Update-Dialog im ISD-Group-Stil:** dunkles Blau mit feinem Raster, ISD-Group-Logo im Ring (dreht sich nur während des Downloads), schlanker Fortschrittsbalken mit Farbverlauf, abgerundete Knöpfe. Das Fenster lässt sich am Kopf verschieben.
+
 ## v1.153.0 — 2026-12-16
 
 ### Geändert

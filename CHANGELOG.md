@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.140.0 — 2026-12-16
+
+### Geändert
+- **Import mit Fortschrittsbalken:** Beim Übernehmen von GitHub, aus weiteren Konten und beim Installieren von Lösungen zeigt ein Fenster, was gerade geladen bzw. übernommen wird; danach lädt die Ansicht von selbst neu.
+- **Kurze Statuszeile:** Nach dem Import eine Zeile statt einer langen Liste; unveränderte gemeinsame Dateien werden nicht mehr gemeldet (nur im Protokoll). Ein Klick auf die Statuszeile blendet die Meldung aus.
+- **Tasten einrichten:** Wer das Fenster beim Start ohne Übernehmen schließt, bekommt es auch bei späteren Updates nicht mehr von selbst; über die Tastenkarte bleibt es erreichbar.
+
+### Behoben
+- Import „Von GitHub …“ (ISD intern) lädt vorher die Freigaben neu – neu freigegebene Werkzeuge erscheinen ohne HiCAD-Neustart.
+- Ein einzelnes Paket von GitHub zeigte trotzdem die zweite Vorschau.
+
 ## v1.139.0 — 2026-12-15
 
 ### Neu

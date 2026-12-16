@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.156.0 — 2026-12-16
+
+### Geändert
+- **„Werkzeuge & Kunden“ im ISD-Group-Stil (Schritt 1):** dunkles Fenster mit ISD-Logo, Reitern mit Symbolen, Karten für Kunde und Werkzeuge. Symbole statt Text für Kundenknöpfe (Neu, Bearbeiten, Entfernen, Lizenzanfrage, Kundenverwaltung, Kundenakte), Alle/Keine/Nur geänderte, Ausgeblendete, Nur angehakte, Auf-/Zuklappen sowie die Spalten Stand, Test, Kunden, Freigabe und Hinweis – jeweils mit erklärendem Tooltip. Kundenliste mit Symbol (Kollege, Kunde, Intern). Die übrigen Reiter folgen im nächsten Schritt und stehen bis dahin hell in einer Karte. Die Seitenleiste bleibt unverändert.
+
 ## v1.155.0 — 2026-12-16
 
 ### Behoben

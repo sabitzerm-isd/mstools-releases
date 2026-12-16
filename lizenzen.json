@@ -1,6 +1,6 @@
 {
   "format": 3,
-  "ausgestellt": "2026-12-15T16:40:32",
+  "ausgestellt": "2026-12-16T10:02:51",
   "salz": "bfa7e5aa9d925eca60fdb20df2e68499",
   "iterationen": 100000,
   "freigaben": [
@@ -362,6 +362,7 @@
     "mspr-fassadenraster-profile",
     "mspr-rab-abdeckleiste",
     "mspr-rab-lamellendach",
+    "msprfassadenanschluss",
     "msprofil-einbauen",
     "msprofil-konfigurator",
     "mspruefung",

@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.145.0 — 2026-12-16
+
+### Geändert
+- **„⬆ Neuere auf GitHub“** (Export-Dialog) und neu im Menü **Verwaltung → „Neuere Werkzeuge auf GitHub aktualisieren …“**: lädt in einem Schritt alle Werkzeuge hoch, die schon auf GitHub liegen und hier neuer sind. Wechselt selbst auf „Intern“, zeigt je Werkzeug „GitHub-Version → neue Version“; noch nie hochgeladene Werkzeuge, Haken und Freigaben bleiben unberührt.
+
 ## v1.144.0 — 2026-12-16
 
 ### Geändert

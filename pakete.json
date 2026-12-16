@@ -589,7 +589,7 @@
       "werkzeug": "msbohrungen",
       "titel": "Teile ändern",
       "version": "1.3",
-      "reife": "beta"
+      "reife": "alpha"
     },
     {
       "kunde": "intern",
@@ -600,7 +600,7 @@
       "werkzeug": "mspt-podesttreppe",
       "titel": "Podesttreppe",
       "version": "0.1.46",
-      "reife": "fertig"
+      "reife": "beta"
     },
     {
       "kunde": "intern",
@@ -611,7 +611,7 @@
       "werkzeug": "msbk-blechkassette",
       "titel": "Blechkassette",
       "version": "0.1.2",
-      "reife": "beta"
+      "reife": "alpha"
     },
     {
       "kunde": "intern",
@@ -1335,7 +1335,7 @@
       "titel": "Estrichwinkel",
       "version": "0.3.0",
       "kommentar": "Erste Fassung: Holzhandlauf mit Nut, Zukaufhalter mit Nebenteilen, Einklebekonsole mit Flachstahl",
-      "reife": "alpha"
+      "reife": "beta"
     }
   ]
 }

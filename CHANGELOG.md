@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.142.0 — 2026-12-16
+
+### Neu
+- Import-Menü (nur ISD intern): „Consulting-Lösungen …“ – Lösungen aus Portal und Git-Quellen in einer Liste, nach HiCAD-Version gefiltert, mit Details, Installieren und Aktualisieren (Laden über den Link, Prüfsumme, Abgleich mit dem Paket, Vorschau).
+- Export, Rechtsklick (Admin): „Als Portal-Paket in eine Git-Quelle veröffentlichen …“ – Release-Anhang und Katalog consulting-index.json; Link, Größe und Prüfsumme fürs Portal.
+
 ## v1.141.0 — 2026-12-16
 
 ### Neu

@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.151.0 — 2026-12-16
+
+### Geändert
+- **Update-Knopf:** Liegen neue oder neuere Werkzeuge bereit, wird der Knopf „Von GitHub“ zum blauen Update-Zeichen mit Anzahl; der Tooltip listet sie. Ein Klick installiert sie sofort (ISD intern und Admin: oberster Menüeintrag). Es gibt dafür keine zusätzliche Abfrage – genutzt wird der vorhandene Abgleich beim Start und einmal pro Stunde im Leerlauf.
+
 ## v1.150.0 — 2026-12-16
 
 ### Geändert

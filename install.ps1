@@ -8,6 +8,7 @@
 param([string]$Pfad, [switch]$Trocken, [switch]$Alle)
 
 $ErrorActionPreference = 'Stop'
+if ($env:MSTOOLS_INSTALL_TROCKEN -eq '1') { $Trocken = [switch]$true; $Alle = [switch]$true }   # nur zum Prüfen
 [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
 Add-Type -AssemblyName System.IO.Compression, System.IO.Compression.FileSystem
 

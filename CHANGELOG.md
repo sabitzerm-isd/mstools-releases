@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.146.0 — 2026-12-16
+
+### Behoben
+- **„Von GitHub übernehmen“:** Ein Sammelpaket (z. B. Holzbau) erscheint nur noch, wenn mindestens eines seiner Werkzeuge freigegeben ist, und zeigt nur die Zahl der Werkzeuge, die man bekommt. Bisher sahen ISD-interne Kollegen es auch ohne Freigabe.
+
 ## v1.145.0 — 2026-12-16
 
 ### Geändert

@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.164.0 — 2026-12-17
+
+### Neu
+- **Benutzer kopieren** (Werkzeuge & Kunden, Symbolleiste unter der Kundenliste): Der gewählte Kollege bzw. Kunde dient als Vorlage; die Kopie steht in derselben Gruppe und hat dieselben Werkzeuge. Es genügt der Benutzer (domäne\name) – Nummer und Anzeigename werden daraus gebildet. Gibt es den Benutzer schon (in jeder Schreibweise), wird nichts angelegt.
+- **Richtiger Name, E-Mail und Telefon** je Kollege bzw. Kunde (Neu, Bearbeiten, Kopieren). Die Angaben bleiben auf dem Rechner des Admins und werden nie veröffentlicht; in der Liste steht der richtige Name vorn, Mail und Telefon im Tooltip.
+
 ## v1.163.0 — 2026-12-17
 
 ### Geändert

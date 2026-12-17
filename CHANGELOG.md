@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.180.0 — 2026-12-17
+
+- **„Ansicht als“ mit Ordnern.** Die Einträge aus dem Lizenzregister stehen in zwei Ordnern: „Kunden“ (Lizenznummern) und
+  „Intern“ (persönliche Kennungen), jeweils nach Namen sortiert und mit Anzahl. Persönliche Kennungen heißen jetzt
+  „Intern …“ statt „Kunde …“, ohne den Vorsatz „USER:“.
+- **Hinweis am Update.** Update-Fenster und Statuszeile sagen schon vor dem Laden, dass das Update ohne Neustart von HiCAD
+  wirksam wird (wenn MSTools über den Starter läuft).
+
 ## v1.179.0 — 2026-12-17
 
 - **Werkzeug deinstallieren.** Rechtsklick auf ein Werkzeug in der Seitenleiste oder im Werkzeugkasten →

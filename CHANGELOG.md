@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.163.0 — 2026-12-17
+
+### Geändert
+- **Rollen des Portals gelten auch beim Download:** Der Katalog „Consulting-Lösungen“ wertet die Mindestrolle einer Lösung aus (extern, isd, consultant, administrator). Wer die Rolle nicht hat, sieht die Lösung ausgegraut mit dem Grund. Beim Veröffentlichen in eine Git-Quelle geht die Mindestrolle aus der Projektdatei in den Katalog; fehlt sie, gilt „isd“.
+
 ## v1.162.0 — 2026-12-17
 
 ### Geändert

@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.168.0 — 2026-12-17
+
+### Neu
+- **Lösungen nach Kollege bzw. Quelle ein- und ausblenden:** Im Katalog „Consulting-Lösungen“ steht über der Liste je Quelle ein Umschalter mit der Anzahl ihrer Lösungen. Per Rechtsklick merkt man sich „meine Quelle“ (★) – eigene Quellen sind beim Öffnen immer zu sehen, die der Kollegen blendet man mit einem Klick dazu. „Nur meine“ und „Alle“ schalten in einem Schritt um; die Wahl wird je Benutzer gemerkt. Installierte Lösungen bleiben immer sichtbar.
+- **Version je Quelle:** Die Liste zeigt je Lösung, von wem sie kommt und welche Version jede Quelle anbietet (z. B. „ISD 2.0 · Kollege 1.9“).
+
 ## v1.167.0 — 2026-12-17
 
 ### Geändert

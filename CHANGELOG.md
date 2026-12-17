@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.176.0 — 2026-12-17
+
+- **Korrektur für verlegte Ordner.** Liegt `custom` bzw. `sys` laut `exe\\filegrup.dat` nicht unter der HiCAD-Installation
+  und liegen Werkzeugdateien noch am alten Platz, fragt MSTools einmal je Sitzung, ob sie in den eingestellten Ordner
+  kopiert werden sollen. Kopiert werden Startskript und Dateien der Werkzeuge aus der Liste; die alten Dateien bleiben,
+  Neueres im Ziel wird nicht überschrieben. Ein „Nein“ wird gemerkt; der Punkt steht dann unter Hilfe ▾.
+- 4 neue Tests.
+
 ## v1.175.0 — 2026-12-17
 
 - **custom-Ordner an anderer Stelle.** Wo `custom` und `sys` liegen, liest MSTools jetzt je HiCAD-Installation aus

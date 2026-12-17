@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.177.0 — 2026-12-17
+
+- **Symbole im Import-Menü.** Vor jedem Punkt steht ein erkennbares Symbol: GitHub-Marke, Weltkugel für das
+  Consulting-Portal, Paket für die ZIP, Kette für den Link, Ordner für „Aus Datei“, Liste für „Installierte Lösungen“.
+- **Symbolgröße im unteren Bereich.** Der Regler geht jetzt von 24 bis 128 Bildpunkten statt von 16 bis 64: ganz klein
+  bleibt das Symbol erkennbar, dafür lässt es sich doppelt so groß ziehen wie bisher.
+
 ## v1.176.0 — 2026-12-17
 
 - **Korrektur für verlegte Ordner.** Liegt `custom` bzw. `sys` laut `exe\\filegrup.dat` nicht unter der HiCAD-Installation

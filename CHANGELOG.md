@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.169.0 — 2026-12-17
+
+### Geändert
+- **Anmeldung im Portal-Fenster bleibt erhalten:** Auf der Anmeldeseite des Consulting-Portals ist „Angemeldet bleiben“ vorgewählt, und die Sitzung übersteht das Schließen des Fensters und von HiCAD. Die Anmeldung gilt für alle HiCAD-Versionen auf dem Rechner. Zugangsdaten speichert MSTools dabei nicht.
+
 ## v1.168.0 — 2026-12-17
 
 ### Neu

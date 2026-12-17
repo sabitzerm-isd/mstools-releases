@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.165.0 — 2026-12-17
+
+### Neu
+- **Gerätebindung (Lizenzierung):** Je Kunde bzw. Kollege lassen sich Gerätekennungen („PC-…“) eintragen. Ohne Eintrag gilt die Freigabe wie bisher auf jedem Rechner; mit Einträgen nur auf diesen Geräten – auf einem anderen Rechner zeigt MSTools keine Werkzeuge aus dieser Freigabe und nennt den Grund. Veröffentlicht werden nur Fingerabdrücke der Gerätekennungen.
+- **Lizenzanfrage mit Gerätekennung:** Die Anfrage enthält die Gerätekennung des Rechners (abgeleitete Kennung, kein Rechnername). „Lizenzanfrage einfügen“ schlägt sie zum Eintragen vor; bei einem schon gebundenen Eintrag fragt MSTools, ob das weitere Gerät dazukommen soll.
+
+### Hinweis
+- Die Gerätebindung wirkt bei Anwendern ab MSTools 1.165.0. Ältere Versionen prüfen das Gerät nicht.
+
 ## v1.164.0 — 2026-12-17
 
 ### Neu

@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.166.0 — 2026-12-17
+
+### Geändert
+- **Hardware-ID für die Gerätebindung:** MSTools liest eine Kennung aus der Hardware des Rechners („HW-…“, abgeleitet aus der Geräte-UUID und der Seriennummer der Hauptplatine). Sie übersteht eine Neuinstallation von Windows. Die bisherige Gerätekennung „PC-…“ gilt weiter; passt eine der beiden, ist das Gerät erkannt.
+- **Immer in der Lizenzanfrage:** Jede Anfrage enthält „Hardware-ID“ und „Gerätekennung“. „Lizenzanfrage einfügen“ vermerkt sie am Eintrag, ohne etwas zu sperren.
+- **Schalter je Lizenz:** „Gerätebindung verwenden“ entscheidet, ob die Freigabe nur auf den vermerkten Geräten gilt. Aus = die Geräte sind nur vermerkt.
+
 ## v1.165.0 — 2026-12-17
 
 ### Neu

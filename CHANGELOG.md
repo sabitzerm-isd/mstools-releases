@@ -1,5 +1,30 @@
 # Changelog
 
+## v1.174.0 — 2026-12-17
+
+- **Updates für installierte Lösungen.** MSTools fragt einmal je Sitzung im Hintergrund, ob Portal bzw. Katalog für eine
+  installierte Lösung eine höhere Version anbieten. Dann: Kennzeichen „⬆ Version“ am Befehl, Zahl am Import-Knopf,
+  Eintrag im Import-Menü. Rechtsklick am Befehl: „Update … installieren …“ (laden, prüfen, Vorschau, installieren)
+  und „Nach Update suchen“.
+- **Herkunft am Befehl.** Der Rechtsklick zeigt Lösung, installierte Version und Quelle; ein Download im Portal-Fenster
+  steht jetzt mit der Quelle „Consulting-Portal“ im Register.
+- Nur für interne Kollegen (wie die übrigen Lösungs-Punkte); ohne installierte Lösung gibt es keine Abfrage.
+- **Alles aktualisieren.** Oberster Punkt im Import-Menü: prüft Werkzeuge auf GitHub und Lösungen im Portal und
+  aktualisiert beides (Lösungen je mit Vorschau).
+- **Herkunftszeichen.** Neben der Version zeigt eine Weltkugel, dass der Befehl aus dem Consulting-Portal kommt
+  (Paketzeichen: aus einer Datei); der Tooltip nennt Lösung, Version und Quelle.
+- 3 neue Tests.
+
+## v1.173.0 — 2026-12-17
+
+- **Fehler melden geht an den Hersteller des Werkzeugs.** Ist am Befehl ein Ansprechpartner Technik hinterlegt
+  (`meldenAn` in der Werkzeugliste), gehen „Fehler melden“ und „Verbesserung vorschlagen“ dorthin, sonst wie bisher
+  an den Betreiber von MSTools. Bei mehreren Adressen gilt die erste gültige.
+- Die Adresse kommt beim Installieren einer Lösung aus den internen Angaben des Katalogs bzw. Portals
+  (`intern.mailTechnik`) oder aus dem Feld `mailTechnik` des Paket-Manifests; bei einer neuen Paketversion ohne
+  Angabe bleibt die bisherige.
+- 12 neue Tests.
+
 ## v1.172.0 — 2026-12-17
 
 - **Lösung aus ZIP: Befehl in der Werkzeugliste.** Enthält ein Consulting-Paket keine `werkzeug.json`, aber ein Makro,

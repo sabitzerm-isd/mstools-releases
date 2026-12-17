@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.178.0 — 2026-12-17
+
+- **Update ohne HiCAD-Neustart.** MSTools besteht jetzt aus einem kleinen Starter (`exe\\Plugins\\MSTools.dll`) und der
+  Kerndatei (`exe\\Plugins\\MSTools\\MSTools.Kern.bin`). HiCAD sperrt nur den Starter. Ein Update tauscht die Kerndatei
+  sofort und lädt sie beim Schließen des Update-Fensters neu; Seitenleiste und Werkzeugkasten sind danach aktuell.
+  Der Starter selbst wird wie bisher nach dem Beenden von HiCAD ersetzt.
+- **Hilfe ▾ → „MSTools neu laden“** lädt die Kerndatei von Hand neu.
+- **Einmalig:** Das Update auf diese Version braucht noch den HiCAD-Neustart, weil der Starter erst damit ankommt.
+- Stil-Dateien werden mit Fassungsnummer geladen, damit nach dem Nachladen nicht die Stile der alten Fassung gelten.
+- Neue Menüpunkte im HiCAD-Menü können erst nach dem nächsten HiCAD-Start erscheinen.
+
 ## v1.177.0 — 2026-12-17
 
 - **Symbole im Import-Menü.** Vor jedem Punkt steht ein erkennbares Symbol: GitHub-Marke, Weltkugel für das

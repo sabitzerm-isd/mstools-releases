@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.167.0 — 2026-12-17
+
+### Geändert
+- **Hardware-ID aus mehreren Hardware-Teilen:** Die Kennung „HW-…“ wird jetzt aus vier Teilen zusammengesetzt – Geräte-UUID, Seriennummer des Geräts, Seriennummer der Hauptplatine und Prozessor-Kennung – und zu einer Nummer verrechnet. Das Lizenzfenster zeigt, aus wie vielen Teilen sie gebildet wurde. Die Kennung aus 1.166.0 wird weiter erkannt. Festplatte und Netzwerkkarte gehören bewusst nicht dazu, weil sie getauscht werden.
+
 ## v1.166.0 — 2026-12-17
 
 ### Geändert

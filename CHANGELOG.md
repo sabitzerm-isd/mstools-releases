@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.170.0 — 2026-12-17
+
+### Geändert
+- **Download-Punkte für alle internen Kollegen:** Consulting-Portal, weitere GitHub-Konten, Consulting-Lösungen, Lösung aus ZIP bzw. über Link und installierte Lösungen sehen jetzt alle Arbeitsplätze mit ISD-Lizenz und alle Kollegen mit eingetragenem Benutzer – auch wenn ihr Rechner eine andere Lizenznummer hat. Kunden sehen sie weiterhin nicht.
+
 ## v1.169.0 — 2026-12-17
 
 ### Geändert

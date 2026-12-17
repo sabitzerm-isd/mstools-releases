@@ -357,17 +357,6 @@
     },
     {
       "kunde": "intern",
-      "erstellt": "2026-12-09T22:34:59",
-      "datei": "MSTools_intern_Balkongelaender.mstools",
-      "url": "https:\/\/github.com\/sabitzerm-isd\/mstools-releases\/releases\/download\/pakete-intern\/MSTools_intern_Balkongelaender_20261209-223502.mstools",
-      "tools": 1,
-      "werkzeug": "msgl-balkongelaender",
-      "titel": "Balkongeländer",
-      "version": "0.1.17",
-      "reife": "beta"
-    },
-    {
-      "kunde": "intern",
       "erstellt": "2026-12-09T23:05:42",
       "datei": "MSTools_intern_PdfImport_Start.mstools",
       "url": "https:\/\/github.com\/sabitzerm-isd\/mstools-releases\/releases\/download\/pakete-intern\/MSTools_intern_PdfImport_Start_20261209-230543.mstools",
@@ -1335,6 +1324,17 @@
       "titel": "Estrichwinkel",
       "version": "0.3.7",
       "kommentar": "Erste Fassung: Holzhandlauf mit Nut, Zukaufhalter mit Nebenteilen, Einklebekonsole mit Flachstahl",
+      "reife": "beta"
+    },
+    {
+      "kunde": "intern",
+      "erstellt": "2026-12-17T22:31:33",
+      "datei": "MSTools_intern_Balkongelaender.mstools",
+      "url": "https:\/\/github.com\/sabitzerm-isd\/mstools-releases\/releases\/download\/pakete-intern\/MSTools_intern_Balkongelaender_20261217-223133.mstools",
+      "tools": 1,
+      "werkzeug": "msgl-balkongelaender",
+      "titel": "Balkongeländer",
+      "version": "0.1.18",
       "reife": "beta"
     }
   ]

@@ -1,5 +1,17 @@
 # Changelog
 
+## v1.175.0 — 2026-12-17
+
+- **custom-Ordner an anderer Stelle.** Wo `custom` und `sys` liegen, liest MSTools jetzt je HiCAD-Installation aus
+  `exe\\filegrup.dat` (Y: bzw. Z:). Werkzeuge werden dorthin installiert und von dort gestartet, auch wenn der
+  Ordner nicht unter der HiCAD-Installation liegt. Vorher landeten sie immer unter der Installation; Werkzeuge, die
+  ihre Dateien über HiCAD suchen (z. B. Varianten), fanden sie dann nicht.
+- Schon installierte Dateien am alten Platz werden weiter gefunden; beim nächsten Installieren bzw. Update gehen sie
+  in den eingestellten Ordner.
+- Lösungs-Installer: die erste Zeile der `filegrup.dat` (ohne Kennbuchstaben) wurde als Laufwerk „C“ gelesen und
+  hat den eingestellten Szenen-Ordner verdeckt – behoben.
+- 5 neue Tests.
+
 ## v1.174.0 — 2026-12-17
 
 - **Updates für installierte Lösungen.** MSTools fragt einmal je Sitzung im Hintergrund, ob Portal bzw. Katalog für eine

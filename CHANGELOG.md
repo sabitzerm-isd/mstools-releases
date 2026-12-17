@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.162.0 — 2026-12-17
+
+### Geändert
+- **Portal und Lösungen nur für eingetragene ISD-Kollegen:** Das Consulting-Portal, „Lösung aus ZIP/über Link installieren“, „Installierte Lösungen“ und weitere GitHub-Konten sehen nur noch der Admin und Arbeitsplätze mit ISD-Lizenz, für deren Windows-Anmeldung ein Benutzer im Lizenzregister steht. Kunden sehen und erreichen diese Funktionen nicht.
+
 ## v1.161.0 — 2026-12-17
 
 ### Geändert

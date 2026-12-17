@@ -1,6 +1,6 @@
 {
   "format": 3,
-  "ausgestellt": "2026-12-17T16:03:43",
+  "ausgestellt": "2026-12-17T16:05:29",
   "salz": "bfa7e5aa9d925eca60fdb20df2e68499",
   "iterationen": 100000,
   "freigaben": [
@@ -627,11 +627,5 @@
     "wilplinger-schlaufengelaender",
     "wilplinger-schlaufengelaender-bemassung",
     "wiplinger-kombi"
-  ],
-  "geraete": {
-    "b4e674b6a9b87e0f8993c0fbb535a453267602f488c3862f469684b3acbabd81": [
-      "0173b6e603bdbd99772eccaf6c9bb6bd3667e72682d7e25a4d10d05aaae3a1a9",
-      "fec807992b3cc4ad8e8f569716be602cd1f8310e8ae425b264dcd48a91fb7c11"
-    ]
-  }
+  ]
 }

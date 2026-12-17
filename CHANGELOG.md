@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.171.0 — 2026-12-17
+
+### Geändert
+- **Lösungen installieren – Optionen des Pakets:** Nennt ein Consulting-Paket eine Wahl (zum Beispiel die Sprache der Vorlagen), kopiert MSTools nur noch die Dateien der vorgewählten Variante statt aller Varianten. Die Vorschau zeigt, welche Variante gilt. Selbst umstellen lässt sich die Wahl in MSTools noch nicht.
+- **Hinweis bei HELiOS-Bedingungen:** Knüpft ein Paket Dateien an eine HELiOS-Version, weist die Vorschau darauf hin, dass MSTools das nicht prüfen kann.
+- **Portal – nur veröffentlichte Versionen:** Eine Version, die in `hicad-consulting-versionen.json` als nicht zu veröffentlichen markiert ist, geht nicht mehr ins Portal; übertragen wird die neueste freigegebene.
+- **Portal – neue Dateinamen:** Der Leistungsumfang mit dem neuen Namen `Consulting-solution_<Projekt>_Scope` wird nicht mehr als Projektbeschreibung hochgeladen.
+- **Portal – Änderungszeilen:** Zeilen ohne Vorsatz („Neu: “, „Änderung: “, „Korrektur: “) meldet die Prüfung vor dem Hochladen; geändert wird nichts.
+
 ## v1.170.0 — 2026-12-17
 
 ### Geändert

@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.160.0 — 2026-12-17
+
+### Neu
+- **Lösung über Link installieren** (Import-Menü, ISD intern/Admin): https-Link einfügen – auch eine HiDrive-Freigabe –, MSTools lädt die ZIP, zeigt den Plan und kopiert erst nach Bestätigung.
+
+### Geändert
+- **Setup-ZIPs nach dem Consulting-Standard:** Projekt-ID und Sprache aus dem Dateinamen, Titel und Projektbeschreibung in der Sprache der Oberfläche (auch bei unterschiedlich benannten Beschreibungsdateien). Setup-Programme und Befehle im Paket werden nicht gestartet – MSTools kopiert die Dateien.
+- **Hinweis auf den HiCAD-Neustart:** Nach dem Installieren oder Deinstallieren eines Plugins sagt MSTools deutlich, dass HiCAD neu gestartet werden muss.
+
 ## v1.159.0 — 2026-12-16
 
 ### Geändert

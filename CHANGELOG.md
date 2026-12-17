@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.179.0 — 2026-12-17
+
+- **Werkzeug deinstallieren.** Rechtsklick auf ein Werkzeug in der Seitenleiste oder im Werkzeugkasten →
+  „Deinstallieren…“ (ISD intern und Admin). Der Eintrag verschwindet aus der Werkzeugliste und aus den Favoriten;
+  Startskript und zugehörige Dateien werden nicht gelöscht, sondern nach `%LOCALAPPDATA%\\MSTools\\entfernt` verschoben.
+  Was ein anderes Werkzeug noch braucht, bleibt liegen. Andere HiCAD-Installationen werden nur mit aufgeräumt, wenn
+  sie dieselbe Werkzeugliste benutzen.
+- Gehört das Werkzeug zu einer installierten Lösung, wird nach Rückfrage die ganze Lösung deinstalliert
+  (wie unter Import ▾ → „Installierte Lösungen …“).
+- „Löschen…“ bleibt wie bisher: nur der Eintrag, die Dateien bleiben.
+
 ## v1.178.0 — 2026-12-17
 
 - **Update ohne HiCAD-Neustart.** MSTools besteht jetzt aus einem kleinen Starter (`exe\\Plugins\\MSTools.dll`) und der

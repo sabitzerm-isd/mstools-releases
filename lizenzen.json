@@ -1,6 +1,6 @@
 {
   "format": 3,
-  "ausgestellt": "2026-12-17T14:26:05",
+  "ausgestellt": "2026-12-17T15:30:06",
   "salz": "bfa7e5aa9d925eca60fdb20df2e68499",
   "iterationen": 100000,
   "freigaben": [
@@ -9,6 +9,7 @@
     "4361f3c6703cc2354e0cefe1aa82db0249b86f4f4b6d08e3088f90e5553a149b",
     "6affad76796c6ecad6abd3f1701e173e9fb8a488f074bce682bd3ac84fae992a",
     "71d23af9ca1a8f1f6f7af195399ea44aae9598239fd5633361992e4bcdf0f75f",
+    "b4e674b6a9b87e0f8993c0fbb535a453267602f488c3862f469684b3acbabd81",
     "bb26aa89d13e59053a0cba1e0083db2d4c735123e71d4b7c9644c374544f5dad",
     "be09023ede2b3b98e77c3d2d144eb3741ca914c39e9236af4090f08f55cee695",
     "c022006496ef6c87b18cbae39e617f76bc117bf2fcd102ded908c23a593d477b",
@@ -138,6 +139,9 @@
       "mspunktwolke-zylinder",
       "mstabslot",
       "pdfimport-start"
+    ],
+    "b4e674b6a9b87e0f8993c0fbb535a453267602f488c3862f469684b3acbabd81": [
+      "msgittermast"
     ],
     "bb26aa89d13e59053a0cba1e0083db2d4c735123e71d4b7c9644c374544f5dad": [
       "attributuebertragung",
@@ -462,5 +466,11 @@
     "wilplinger-schlaufengelaender",
     "wilplinger-schlaufengelaender-bemassung",
     "wiplinger-kombi"
-  ]
+  ],
+  "geraete": {
+    "b4e674b6a9b87e0f8993c0fbb535a453267602f488c3862f469684b3acbabd81": [
+      "0173b6e603bdbd99772eccaf6c9bb6bd3667e72682d7e25a4d10d05aaae3a1a9",
+      "fec807992b3cc4ad8e8f569716be602cd1f8310e8ae425b264dcd48a91fb7c11"
+    ]
+  }
 }

@@ -1,5 +1,17 @@
 # Changelog
 
+## v1.172.0 — 2026-12-17
+
+- **Lösung aus ZIP: Befehl in der Werkzeugliste.** Enthält ein Consulting-Paket keine `werkzeug.json`, aber ein Makro,
+  das ein Programm startet (`FUNC sNet.StartAssembly…`), legt MSTools daraus einen Befehl an: Titel, Beschreibung,
+  Version und HiCAD-Versionen aus dem Paket, Gruppe „Ohne Gruppe“ (von dort verschieben), vorläufiges Symbol.
+  Gestartet wird über ein kleines Startskript neben dem Makro; „Entfernen“ räumt es wieder weg.
+- **Belegte Tasten bleiben.** Bringt so ein Paket ein Tastenmakro für eine schon belegte Taste mit, bleibt die Taste
+  zunächst wie sie ist. In der Vorschau wählbar: bleibt, ersetzen (mit Sicherung) oder auf eine freie Taste legen.
+- Neue Paketversion: der Befehl wird dort aktualisiert, wohin er verschoben wurde; ein selbst gewähltes Symbol bleibt.
+- Titel des Pakets wird auch gelesen, wenn er im Manifest als einfacher Text steht (einsprachige Pakete).
+- 7 neue Tests. Start aus der Liste in HiCAD noch nicht abgenommen.
+
 ## v1.171.0 — 2026-12-17
 
 ### Geändert

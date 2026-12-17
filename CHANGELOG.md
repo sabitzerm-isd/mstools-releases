@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.161.0 — 2026-12-17
+
+### Geändert
+- **Portal-Fenster lädt Download-Links selbst:** Ein Klick auf einen Download im Consulting-Portal – auch wenn er auf HiDrive, GitHub oder eine ZIP auf einer anderen Seite zeigt – lädt die Datei in MSTools und bietet die Installation an, statt den Standardbrowser zu öffnen.
+
 ## v1.160.0 — 2026-12-17
 
 ### Neu

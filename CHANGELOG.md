@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.187.0 — 2026-12-18
+
+- **Plugins deinstallieren.** Eine Lösung mit einem Plugin, das HiCAD gerade geladen hat, lässt sich jetzt deinstallieren:
+  Die gesperrte Datei wird weggeräumt statt gelöscht. Das Plugin bleibt bis zum nächsten Start von HiCAD im Speicher und
+  ist danach weg; die weggeräumte Datei löscht MSTools später selbst.
+- **Ruhigeres Update-Zeichen.** Das Import-Symbol bleibt, wie es ist; liegen Updates bereit, kommt nur eine kleine blaue
+  Zahl dazu – kein Rot und kein großer Kreis mehr. Der Pfeil für Updates zeigt überall nach unten (⬇).
+- Die Rückfrage beim Deinstallieren einer Lösung ohne Befehl nennt den Titel der Lösung statt „X gehört zur Lösung X“.
+
 ## v1.186.0 — 2026-12-18
 
 - **Übersicht „Lösungen und Consulting-Portal“.** Jeder Punkt hat ein Symbol. Nach dem Schließen eines geöffneten Fensters

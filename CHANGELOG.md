@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.185.0 — 2026-12-18
+
+- **Lösungen, die in HiCAD selbst starten.** Die Gruppe heißt jetzt „Installierte Lösungen (Start in HiCAD)“. An jeder
+  Zeile steht, wie die Lösung zum Zug kommt: „eigenes Plugin“, „läuft mit HiCAD-Befehl“, „Taste S“ oder „ergänzt HiCAD“.
+  MSTools leitet das aus den installierten Dateien ab; nennt der Hersteller den Aufruf im Paket (Manifest „aufruf“), gilt
+  sein Text.
+- Die Zeilen starten nichts: Ein Klick sagt in der Statuszeile, wie die Lösung aufgerufen wird; der Tooltip erklärt es
+  ausführlich. Ansehen und Deinstallieren über den Rechtsklick.
+- Als Name steht der Titel der Lösung aus dem Portal statt des Projektnamens, sobald MSTools das Portal einmal gelesen hat.
+
 ## v1.184.0 — 2026-12-18
 
 - **Ein Fenster statt vieler Menüpunkte.** Import ▾ → „Lösungen und Consulting-Portal …“ öffnet ein Fenster mit allen

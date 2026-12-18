@@ -1,6 +1,6 @@
 {
   "format": 3,
-  "ausgestellt": "2026-12-18T20:52:57",
+  "ausgestellt": "2026-12-18T20:53:23",
   "salz": "bfa7e5aa9d925eca60fdb20df2e68499",
   "iterationen": 100000,
   "freigaben": [
@@ -35,7 +35,6 @@
     ],
     "3beb5583708ba0ea15f5a7d610c36097643198c747fe1d12740d7f501a8acd1b": [
       "msbohrungen",
-      "msfensteranschluss",
       "msformrohrende",
       "msgehrung",
       "msgittermast",
@@ -55,7 +54,6 @@
       "mspunktwolke-wand",
       "mspunktwolke-zylinder",
       "mstabslot",
-      "mstueranschluss",
       "pdfimport-start",
       "rasteraufteilung",
       "tankstellenueberdachung"

@@ -1,6 +1,6 @@
 {
   "format": 3,
-  "ausgestellt": "2026-12-18T20:52:14",
+  "ausgestellt": "2026-12-18T20:52:25",
   "salz": "bfa7e5aa9d925eca60fdb20df2e68499",
   "iterationen": 100000,
   "freigaben": [
@@ -34,7 +34,6 @@
       "mspunktwolke-zylinder"
     ],
     "3beb5583708ba0ea15f5a7d610c36097643198c747fe1d12740d7f501a8acd1b": [
-      "msbk-blechkassette",
       "msbohrungen",
       "msfensteranschluss",
       "msformrohrende",
@@ -42,9 +41,6 @@
       "msgittermast",
       "msgl-balkongelaender",
       "mslg-estrichwinkel",
-      "msoptimierung",
-      "mspr-fassadenraster",
-      "mspr-fassadenraster-profile",
       "mspt-podesttreppe",
       "mspunktwolke-aufmass",
       "mspunktwolke-auto",
@@ -58,7 +54,6 @@
       "mspunktwolke-treppe",
       "mspunktwolke-wand",
       "mspunktwolke-zylinder",
-      "msstandardtreppe",
       "mstabslot",
       "mstueranschluss",
       "pdfimport-start",

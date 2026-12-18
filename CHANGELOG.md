@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.186.0 — 2026-12-18
+
+- **Übersicht „Lösungen und Consulting-Portal“.** Jeder Punkt hat ein Symbol. Nach dem Schließen eines geöffneten Fensters
+  kommt man in die Übersicht zurück – außer es wurde etwas installiert, dann geht es zurück zu HiCAD.
+- **Zustand der Einrichtung.** Der Punkt „Zugang zum Consulting-Portal“ ist grün hinterlegt, wenn der Zugang gespeichert
+  ist und das Portal antwortet, und schwach rot, wenn er fehlt oder nicht geht. MSTools prüft das beim Öffnen der Übersicht.
+- **„Ansicht als“ zeigt das Portal richtig.** In der Vorschau als „ISD intern“ oder als eingetragener Kollege erscheint
+  der Punkt „Lösungen und Consulting-Portal …“ jetzt so, wie ihn diese Kollegen sehen. Bisher blendete die Vorschau ihn
+  immer aus; die Kollegen selbst hatten ihn schon. Kunden sehen ihn weiterhin nie.
+
 ## v1.185.0 — 2026-12-18
 
 - **Lösungen, die in HiCAD selbst starten.** Die Gruppe heißt jetzt „Installierte Lösungen (Start in HiCAD)“. An jeder

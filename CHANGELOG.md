@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.182.0 — 2026-12-18
+
+- **Zurück zu HiCAD.** Nach einer Installation aus dem Portal-Fenster fragt MSTools: „Zurück zu HiCAD“ schließt das
+  Portal-Fenster und holt HiCAD nach vorn, „Im Portal bleiben“ lässt es offen. Der Text nennt die Gruppe, in der die neuen
+  Befehle stehen; die Gruppe wird aufgeklappt. Bei der Mehrfachauswahl kommt die Rückfrage einmal am Ende.
+- **Lösungen ohne Befehl.** Bringt eine Lösung keinen Befehl für MSTools mit (sie arbeitet in HiCAD selbst), sagt der
+  Abschlusstext das ausdrücklich und verweist auf „Installierte Lösungen …“.
+- **Paket älter als im Portal genannt.** Liefert der Link im Portal noch ein älteres Paket als die genannte Version, sagt
+  MSTools das nach der Installation deutlich und bietet dasselbe Update nicht endlos wieder an.
+
 ## v1.181.0 — 2026-12-18
 
 - **Consulting-Portal: Projekt-Abfrage.** MSTools liest die Lösungen jetzt über die neue Abfrage des Portals

@@ -1,5 +1,29 @@
 # Changelog
 
+## v1.184.0 — 2026-12-18
+
+- **Ein Fenster statt vieler Menüpunkte.** Import ▾ → „Lösungen und Consulting-Portal …“ öffnet ein Fenster mit allen
+  Möglichkeiten in drei Abschnitten (Lösung holen, Installiertes, Einrichten) – jede mit einem Satz, was sie tut. Das
+  Import-Menü selbst ist wieder kurz.
+- **Lösungen ohne Befehl sind sichtbar.** Installierte Lösungen, die in HiCAD selbst arbeiten und keinen Befehl haben,
+  stehen in der Seitenleiste unter „Installierte Lösungen (ohne Befehl)“. Ein Klick zeigt, was installiert ist; per
+  Rechtsklick lässt sich die Lösung deinstallieren.
+- **Freigabe.** Befehle aus installierten Lösungen (Consulting-Portal, Paket eines Kollegen) stehen nicht mehr in der
+  eigenen Freigabe und können nicht auf das eigene GitHub hochgeladen werden; das Fenster sagt, welche es betrifft.
+
+## v1.183.0 — 2026-12-18
+
+- **HiDrive-Links im Katalog.** Lösungen, deren Link im Portal eine HiDrive-Freigabe ist, werden jetzt wie bei
+  „Lösung über Link installieren“ direkt geladen (bisher kam die Freigabe-Seite statt der Datei).
+- **Klare Meldung, wenn kein Paket kommt.** MSTools sagt, ob der Link ein Setup-Programm, eine Seite (Anmeldung, Freigabe
+  eines Ordners) oder etwas anderes liefert – statt nur „keine ZIP“.
+- **Paket ansehen.** Die Vorschau vor der Installation hat die Knöpfe „Paket öffnen“ (Inhalt der ZIP im Explorer) und
+  „Im Ordner zeigen“.
+- **Katalogfenster.** Die Quellen-Knöpfe erscheinen nur noch, wenn es mehr als eine Quelle gibt, und heißen dann
+  „Quellen ein- und ausblenden“.
+- **Update, das keines ist.** Nennt das Portal eine neuere Version, liefert der Link aber nur die schon installierte
+  Fassung, sagt MSTools das und zeigt dieses Update nicht weiter an, bis das Portal eine höhere Version nennt.
+
 ## v1.182.0 — 2026-12-18
 
 - **Zurück zu HiCAD.** Nach einer Installation aus dem Portal-Fenster fragt MSTools: „Zurück zu HiCAD“ schließt das

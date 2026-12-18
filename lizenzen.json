@@ -1,6 +1,6 @@
 {
   "format": 3,
-  "ausgestellt": "2026-12-18T20:51:45",
+  "ausgestellt": "2026-12-18T20:52:14",
   "salz": "bfa7e5aa9d925eca60fdb20df2e68499",
   "iterationen": 100000,
   "freigaben": [
@@ -95,7 +95,6 @@
     "4361f3c6703cc2354e0cefe1aa82db0249b86f4f4b6d08e3088f90e5553a149b": [
       "attributuebertragung",
       "bohrungsanalyse",
-      "glas-als-dxf",
       "glasgelaender-konfigurator",
       "msbk-blechkassette",
       "msbohrungen",
@@ -103,11 +102,9 @@
       "msformrohrende",
       "msgittermast",
       "msgl-balkongelaender",
-      "msnachbau",
       "msoptimierung",
       "mspr-fassadenraster",
       "mspr-fassadenraster-profile",
-      "mspruefung",
       "mspt-podesttreppe",
       "mspunktwolke-aufmass",
       "mspunktwolke-auto",
@@ -123,8 +120,7 @@
       "mspunktwolke-zylinder",
       "msstepexport",
       "mstabslot",
-      "pdfimport-start",
-      "stueckliste"
+      "pdfimport-start"
     ],
     "6affad76796c6ecad6abd3f1701e173e9fb8a488f074bce682bd3ac84fae992a": [
       "gartentor-konfigurator",

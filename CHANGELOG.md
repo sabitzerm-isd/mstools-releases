@@ -1,5 +1,21 @@
 # Changelog
 
+## v1.181.0 — 2026-12-18
+
+- **Consulting-Portal: Projekt-Abfrage.** MSTools liest die Lösungen jetzt über die neue Abfrage des Portals
+  (`hcs/v1/projects`, nur lesend, ab Rolle ISD-Mitarbeiter, Anmeldung mit Benutzer und Anwendungspasswort).
+  Damit funktionieren „Consulting-Lösungen …“, „Nach Update suchen“ und „Alles aktualisieren“ für Lösungen aus dem Portal.
+- **Updates über die Projekt-GUID.** Installierte Lösungen werden über ihre Projekt-GUID mit dem Portal verglichen
+  (bisher nur über den Projektnamen, den das Portal nicht kennt).
+- **Mehrfachauswahl aus dem Portal.** Die ZIP „Auswahl für Installation“ aus dem Portal lässt sich über
+  „Lösung oder Portal-Auswahl aus ZIP installieren …“ einlesen: MSTools zeigt, welche Lösungen einen Download haben,
+  lädt sie nacheinander und installiert jede mit der gewohnten Vorschau.
+- **Werte aus dem Portal.** Beim Installieren aus dem Portal kommt der Ansprechpartner Technik an die Befehle
+  („Fehler melden“ geht dorthin). Nur Admin: „Werte aus dem Portal aktualisieren (Admin) …“ zeigt je installierter Lösung,
+  was das Portal liefert, und übernimmt Ansprechpartner, fehlende Stichwörter und eine fehlende Beschreibung.
+- Der Link des Portals ist nicht an eine Version gebunden: Weicht die Version des Pakets von der im Portal ab,
+  gibt es einen Hinweis in der Vorschau statt eines Abbruchs.
+
 ## v1.180.0 — 2026-12-17
 
 - **„Ansicht als“ mit Ordnern.** Die Einträge aus dem Lizenzregister stehen in zwei Ordnern: „Kunden“ (Lizenznummern) und

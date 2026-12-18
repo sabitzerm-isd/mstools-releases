@@ -1,6 +1,6 @@
 {
   "format": 3,
-  "ausgestellt": "2026-12-18T20:53:23",
+  "ausgestellt": "2026-12-18T20:53:55",
   "salz": "bfa7e5aa9d925eca60fdb20df2e68499",
   "iterationen": 100000,
   "freigaben": [
@@ -37,16 +37,11 @@
       "msbohrungen",
       "msformrohrende",
       "msgehrung",
-      "msgittermast",
       "msgl-balkongelaender",
       "mslg-estrichwinkel",
       "mspt-podesttreppe",
-      "mspunktwolke-aufmass",
-      "mspunktwolke-auto",
       "mspunktwolke-ebene",
-      "mspunktwolke-gewoelbe",
       "mspunktwolke-kante",
-      "mspunktwolke-kontrolle",
       "mspunktwolke-leitung",
       "mspunktwolke-profil",
       "mspunktwolke-stuetze",
@@ -55,8 +50,7 @@
       "mspunktwolke-zylinder",
       "mstabslot",
       "pdfimport-start",
-      "rasteraufteilung",
-      "tankstellenueberdachung"
+      "rasteraufteilung"
     ],
     "3c83b4723d2d59e3816443e65bb7a05d0582faa820b0c72ea5bacd4a85e5b688": [
       "bohrungsanalyse",

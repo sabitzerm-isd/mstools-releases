@@ -1,6 +1,6 @@
 {
   "format": 3,
-  "ausgestellt": "2026-12-18T14:07:41",
+  "ausgestellt": "2026-12-18T14:14:14",
   "salz": "bfa7e5aa9d925eca60fdb20df2e68499",
   "iterationen": 100000,
   "freigaben": [
@@ -151,6 +151,7 @@
       "mspunktwolke-wand",
       "mspunktwolke-zylinder",
       "mstabslot",
+      "mstreppe",
       "pdfimport-start",
       "schiebetor"
     ],
@@ -407,6 +408,7 @@
       "mspunktwolke-wand",
       "mspunktwolke-zylinder",
       "mstabslot",
+      "mstreppe",
       "pdfimport-start"
     ],
     "df16abcd5242335589be05b492f1a475d05a97c0ca6fc9c6bd371ff3bb50c776": [

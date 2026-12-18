@@ -1,6 +1,6 @@
 {
   "format": 3,
-  "ausgestellt": "2026-12-18T09:45:27",
+  "ausgestellt": "2026-12-18T14:07:41",
   "salz": "bfa7e5aa9d925eca60fdb20df2e68499",
   "iterationen": 100000,
   "freigaben": [
@@ -133,7 +133,9 @@
       "msbohrungen",
       "msdwgexport",
       "msformrohrende",
+      "msgittermast",
       "msgl-balkongelaender",
+      "mslg-estrichwinkel",
       "msoptimierung",
       "mspt-podesttreppe",
       "mspunktwolke-aufmass",

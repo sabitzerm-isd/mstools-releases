@@ -1,6 +1,6 @@
 {
   "format": 3,
-  "ausgestellt": "2026-12-18T20:52:36",
+  "ausgestellt": "2026-12-18T20:52:57",
   "salz": "bfa7e5aa9d925eca60fdb20df2e68499",
   "iterationen": 100000,
   "freigaben": [
@@ -275,7 +275,6 @@
       "pdfimport-start"
     ],
     "df16abcd5242335589be05b492f1a475d05a97c0ca6fc9c6bd371ff3bb50c776": [
-      "attributuebertragung",
       "bohrungsanalyse",
       "glas-als-dxf",
       "glasgelaender-konfigurator",
@@ -289,7 +288,6 @@
       "msoptimierung",
       "mspr-fassadenraster",
       "mspr-rab-lamellendach",
-      "mspruefung",
       "mspt-podesttreppe",
       "mspunktwolke-aufmass",
       "mspunktwolke-auto",

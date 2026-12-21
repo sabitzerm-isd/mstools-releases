@@ -1,6 +1,6 @@
 {
   "format": 3,
-  "ausgestellt": "2026-12-20T17:34:02",
+  "ausgestellt": "2026-12-21T15:41:19",
   "salz": "bfa7e5aa9d925eca60fdb20df2e68499",
   "iterationen": 100000,
   "freigaben": [
@@ -488,6 +488,7 @@
     "msstuetzenstoss",
     "mstreppe",
     "mstueranschluss",
+    "mstw-trennwand",
     "msvd-vordach",
     "mswh-wandhandlauf",
     "mszn-zaun",

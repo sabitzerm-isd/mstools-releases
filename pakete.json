@@ -1391,7 +1391,7 @@
       "werkzeug": "mscp-carport",
       "titel": "Carport",
       "version": "0.6.0",
-      "reife": "fertig"
+      "reife": "alpha"
     },
     {
       "kunde": "intern",
@@ -1402,7 +1402,7 @@
       "werkzeug": "msvd-vordach",
       "titel": "Vordach",
       "version": "0.6.0",
-      "reife": "fertig"
+      "reife": "alpha"
     }
   ]
 }

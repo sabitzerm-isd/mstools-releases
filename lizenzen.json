@@ -1,6 +1,6 @@
 {
   "format": 3,
-  "ausgestellt": "2026-12-22T09:57:44",
+  "ausgestellt": "2026-12-22T15:59:30",
   "salz": "bfa7e5aa9d925eca60fdb20df2e68499",
   "iterationen": 100000,
   "freigaben": [
@@ -315,6 +315,7 @@
     "mscp-carport",
     "msdwgexport",
     "msef-elementfassade",
+    "msef-plaene",
     "msfassade-de04",
     "msfassade-de05",
     "msfassade-de08",

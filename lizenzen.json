@@ -1,6 +1,6 @@
 {
   "format": 3,
-  "ausgestellt": "2026-12-22T16:32:07",
+  "ausgestellt": "2026-12-22T16:32:25",
   "salz": "bfa7e5aa9d925eca60fdb20df2e68499",
   "iterationen": 100000,
   "freigaben": [
@@ -35,6 +35,7 @@
     ],
     "3beb5583708ba0ea15f5a7d610c36097643198c747fe1d12740d7f501a8acd1b": [
       "msbohrungen",
+      "mscp-carport",
       "msformrohrende",
       "msgehrung",
       "msgl-balkongelaender",
@@ -49,6 +50,9 @@
       "mspunktwolke-wand",
       "mspunktwolke-zylinder",
       "mstabslot",
+      "mstw-trennwand",
+      "msvd-vordach",
+      "mszn-zaun",
       "pdfimport-start",
       "rasteraufteilung"
     ],

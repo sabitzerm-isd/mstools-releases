@@ -1336,6 +1336,73 @@
       "titel": "Elementfassade",
       "version": "0.8.0",
       "reife": "fertig"
+    },
+    {
+      "kunde": "intern",
+      "erstellt": "2026-12-22T09:57:42",
+      "datei": "MSTools_intern_Paneel.mstools",
+      "url": "https:\/\/github.com\/sabitzerm-isd\/mstools-releases\/releases\/download\/pakete-intern\/MSTools_intern_Paneel_20261222-095744.mstools",
+      "tools": 1,
+      "werkzeug": "mspa-paneel",
+      "titel": "Paneel",
+      "version": "0.2.0",
+      "kommentar": "Erste Fassung: Paneel mit U-Rahmen, zwei Blechen, Nieten, Verschraubung je Ecke, Beschichtung",
+      "reife": "alpha"
+    },
+    {
+      "kunde": "intern",
+      "erstellt": "2026-12-22T09:57:42",
+      "datei": "MSTools_intern_Trennwand.mstools",
+      "url": "https:\/\/github.com\/sabitzerm-isd\/mstools-releases\/releases\/download\/pakete-intern\/MSTools_intern_Trennwand_20261222-095744.mstools",
+      "tools": 1,
+      "werkzeug": "mstw-trennwand",
+      "titel": "Trennwand",
+      "version": "0.19.0",
+      "reife": "fertig"
+    },
+    {
+      "kunde": "intern",
+      "erstellt": "2026-12-22T09:57:43",
+      "datei": "MSTools_intern_Trennwand_Plaene.mstools",
+      "url": "https:\/\/github.com\/sabitzerm-isd\/mstools-releases\/releases\/download\/pakete-intern\/MSTools_intern_Trennwand_Plaene_20261222-095744.mstools",
+      "tools": 1,
+      "werkzeug": "mstw-plaene",
+      "titel": "Trennwand – Pläne",
+      "version": "0.19.0",
+      "reife": "fertig"
+    },
+    {
+      "kunde": "intern",
+      "erstellt": "2026-12-22T09:57:44",
+      "datei": "MSTools_intern_Zaun.mstools",
+      "url": "https:\/\/github.com\/sabitzerm-isd\/mstools-releases\/releases\/download\/pakete-intern\/MSTools_intern_Zaun_20261222-095744.mstools",
+      "tools": 1,
+      "werkzeug": "mszn-zaun",
+      "titel": "Zaun",
+      "version": "0.21.0",
+      "reife": "alpha"
+    },
+    {
+      "kunde": "intern",
+      "erstellt": "2026-12-22T09:57:44",
+      "datei": "MSTools_intern_Carport.mstools",
+      "url": "https:\/\/github.com\/sabitzerm-isd\/mstools-releases\/releases\/download\/pakete-intern\/MSTools_intern_Carport_20261222-095744.mstools",
+      "tools": 1,
+      "werkzeug": "mscp-carport",
+      "titel": "Carport",
+      "version": "0.4.0",
+      "reife": "alpha"
+    },
+    {
+      "kunde": "intern",
+      "erstellt": "2026-12-22T09:57:44",
+      "datei": "MSTools_intern_Vordach.mstools",
+      "url": "https:\/\/github.com\/sabitzerm-isd\/mstools-releases\/releases\/download\/pakete-intern\/MSTools_intern_Vordach_20261222-095744.mstools",
+      "tools": 1,
+      "werkzeug": "msvd-vordach",
+      "titel": "Vordach",
+      "version": "0.4.5",
+      "reife": "fertig"
     }
   ]
 }

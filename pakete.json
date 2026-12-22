@@ -173,18 +173,6 @@
     },
     {
       "kunde": "intern",
-      "erstellt": "2026-10-17T10:05:24",
-      "datei": "MSTools_intern_Treppe.mstools",
-      "url": "https:\/\/github.com\/sabitzerm-isd\/mstools-releases\/releases\/download\/pakete-intern\/MSTools_intern_Treppe_20261017-100525.mstools",
-      "tools": 1,
-      "werkzeug": "mstreppe",
-      "titel": "Treppe",
-      "version": "0.1.95",
-      "kommentar": "Neu: Holme über „Einrückung vom Stufenrand“ legen (Stufenaußenkante bis Holmaußenkante). Zackenholm um rechteckige Ecke mit Luft unter der Stufe.",
-      "reife": "alpha"
-    },
-    {
-      "kunde": "intern",
       "erstellt": "2026-11-09T20:13:19",
       "datei": "MSTools_intern_Glas_als_DXF.mstools",
       "url": "https:\/\/github.com\/sabitzerm-isd\/mstools-releases\/releases\/download\/pakete-intern\/MSTools_intern_Glas_als_DXF_20261109-201319.mstools",
@@ -1316,25 +1304,37 @@
     },
     {
       "kunde": "intern",
-      "erstellt": "2026-12-21T15:41:19",
-      "datei": "MSTools_intern_Bearbeitungen_zaehlen.mstools",
-      "url": "https:\/\/github.com\/sabitzerm-isd\/mstools-releases\/releases\/download\/pakete-intern\/MSTools_intern_Bearbeitungen_zaehlen_20261221-154119.mstools",
+      "erstellt": "2026-12-22T09:56:55",
+      "datei": "MSTools_intern_Treppe.mstools",
+      "url": "https:\/\/github.com\/sabitzerm-isd\/mstools-releases\/releases\/download\/pakete-intern\/MSTools_intern_Treppe_20261222-095655.mstools",
       "tools": 1,
-      "werkzeug": "bohrungsanalyse",
-      "titel": "Bearbeitungen zählen",
-      "version": "0.5.0",
-      "kommentar": "v0.5: Knopf \"In Attribut schreiben\": Bearbeitungstext je Teil (Lang- oder Kurztext) in ein waehlbares Teileattribut; fremde Inhalte und unsicher ausgewertete Teile bleiben unberuehrt, mit Rueckfrage · v0.4: Kantbleche - Bohrungen, Langloecher, Rechteckloecher, Senkbohrungen und Gewinde werden aus dem Featureprotokoll gelesen (die HiCAD-Analyse fand dort nur einen Teil) · Scheitert die Analyse an einem Teil, liest das Werkzeug die Normbearbeitungen aus dem Featureprotokoll; Bohrungen mit Kernlochmass an Importen bekommen einen Hinweis (Gewinde vermutlich verloren) · v0.3: Nachbauen - importierte Teile (IFC) als echte HiCAD-Teile in einer neuen Zeichnung: Stahlbleche und gerade Profile mit Bohrungen, Langloechern, Ausschnitten und Endschnitten · Jedes nachgebaute Teil wird ueber das Volumen gegen das Ausgangsteil geprueft; was nicht nachgebaut wird, steht im Bericht · Importteile werden ueber ihre IFC-Klasse eingeordnet; Koerper ohne Klasse nach ihrer Form; Schweissnaht-Koerper zaehlen nicht mehr als Profil · v0.2: Ergebnis zuerst als Liste im Dialog (Positionen mit Einzelheiten, Bearbeitungen, Verbindungsmittel, Suche), Export danach · In HiCAD markieren: Teile der gewaehlten Zeilen auswaehlen · HiCAD-Originalsymbole; Bohrung durch mehrere Waende eines Profils zaehlt als eine (umschaltbar) · Berichtigt: Bohrung mit zwei Senkungen zaehlte doppelt; Teile ohne Position stehen je Bezeichnung in eigener Zeile · Neu: ersetzt die Bohrungsanalyse - DLL statt Skript, Dialog in HiCAD-Optik · Anwendungsbereich Konstruktion oder Auswahlliste; Teilearten und Bearbeitungsarten waehlbar · Ausgaben HTML, TXT, CSV, Word im ISD-Design und Bauliste; fuenf Sprachen · Senkbohrungen zaehlen nicht mehr doppelt; nicht auswertbare Teile stehen in einer eigenen Liste statt als 0",
+      "werkzeug": "mstreppe",
+      "titel": "Treppe",
+      "version": "0.1.99",
+      "kommentar": "Neu: Geländer an Treppen mit Grundriss (Wange, Flachstahl, Industrie, Holm), verzogene Ecke für Kragarm-, Bolzen- und Satteltreppe, Vorbemessung (Stufe, Wange, Holm) als Hinweis, Technikprüfung aller Ausführungen, Kontroll-Chat (deploy\\kontrolle.ps1). Korrekturen: Zackenholm, Pratzen und Wangen nicht mehr im Fußboden, Bolzen am Podest und in der Ecke, Ausrollen auch nach HiCAD 2027 SP1.",
       "reife": "alpha"
     },
     {
       "kunde": "intern",
-      "erstellt": "2026-12-21T15:41:19",
+      "erstellt": "2026-12-22T09:56:55",
+      "datei": "MSTools_intern_Bearbeitungen_zaehlen.mstools",
+      "url": "https:\/\/github.com\/sabitzerm-isd\/mstools-releases\/releases\/download\/pakete-intern\/MSTools_intern_Bearbeitungen_zaehlen_20261222-095655.mstools",
+      "tools": 1,
+      "werkzeug": "bohrungsanalyse",
+      "titel": "Bearbeitungen zählen",
+      "version": "0.6.0",
+      "kommentar": "v0.6: Dialog aufgeraeumt - Listen ohne Querrollen, leere Zellen statt Nullen, Export und Teileattribut als getrennte Gruppen, Version im Titel · v0.5: Knopf \"In Attribut schreiben\": Bearbeitungstext je Teil (Lang- oder Kurztext) in ein waehlbares Teileattribut; fremde Inhalte und unsicher ausgewertete Teile bleiben unberuehrt, mit Rueckfrage · v0.4: Kantbleche - Bohrungen, Langloecher, Rechteckloecher, Senkbohrungen und Gewinde werden aus dem Featureprotokoll gelesen (die HiCAD-Analyse fand dort nur einen Teil) · Scheitert die Analyse an einem Teil, liest das Werkzeug die Normbearbeitungen aus dem Featureprotokoll; Bohrungen mit Kernlochmass an Importen bekommen einen Hinweis (Gewinde vermutlich verloren) · v0.3: Nachbauen - importierte Teile (IFC) als echte HiCAD-Teile in einer neuen Zeichnung: Stahlbleche und gerade Profile mit Bohrungen, Langloechern, Ausschnitten und Endschnitten · Jedes nachgebaute Teil wird ueber das Volumen gegen das Ausgangsteil geprueft; was nicht nachgebaut wird, steht im Bericht · Importteile werden ueber ihre IFC-Klasse eingeordnet; Koerper ohne Klasse nach ihrer Form; Schweissnaht-Koerper zaehlen nicht mehr als Profil · v0.2: Ergebnis zuerst als Liste im Dialog (Positionen mit Einzelheiten, Bearbeitungen, Verbindungsmittel, Suche), Export danach · In HiCAD markieren: Teile der gewaehlten Zeilen auswaehlen · HiCAD-Originalsymbole; Bohrung durch mehrere Waende eines Profils zaehlt als eine (umschaltbar) · Berichtigt: Bohrung mit zwei Senkungen zaehlte doppelt; Teile ohne Position stehen je Bezeichnung in eigener Zeile · Neu: ersetzt die Bohrungsanalyse - DLL statt Skript, Dialog in HiCAD-Optik · Anwendungsbereich Konstruktion oder Auswahlliste; Teilearten und Bearbeitungsarten waehlbar · Ausgaben HTML, TXT, CSV, Word im ISD-Design und Bauliste; fuenf Sprachen · Senkbohrungen zaehlen nicht mehr doppelt; nicht auswertbare Teile stehen in einer eigenen Liste statt als 0",
+      "reife": "alpha"
+    },
+    {
+      "kunde": "intern",
+      "erstellt": "2026-12-22T09:56:55",
       "datei": "MSTools_intern_Elementfassade.mstools",
-      "url": "https:\/\/github.com\/sabitzerm-isd\/mstools-releases\/releases\/download\/pakete-intern\/MSTools_intern_Elementfassade_20261221-154119.mstools",
+      "url": "https:\/\/github.com\/sabitzerm-isd\/mstools-releases\/releases\/download\/pakete-intern\/MSTools_intern_Elementfassade_20261222-095655.mstools",
       "tools": 1,
       "werkzeug": "msef-elementfassade",
       "titel": "Elementfassade",
-      "version": "0.7.4",
+      "version": "0.8.0",
       "reife": "fertig"
     }
   ]

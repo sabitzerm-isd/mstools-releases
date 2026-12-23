@@ -1,6 +1,6 @@
 {
   "format": 3,
-  "ausgestellt": "2026-12-22T16:32:25",
+  "ausgestellt": "2026-12-23T09:30:17",
   "salz": "bfa7e5aa9d925eca60fdb20df2e68499",
   "iterationen": 100000,
   "freigaben": [
@@ -58,6 +58,8 @@
     ],
     "3c83b4723d2d59e3816443e65bb7a05d0582faa820b0c72ea5bacd4a85e5b688": [
       "bohrungsanalyse",
+      "msbk-blechkassette",
+      "mscp-carport",
       "msdwgexport",
       "msformrohrende",
       "msgehrung",
@@ -78,6 +80,10 @@
       "mspunktwolke-zylinder",
       "msstepexport",
       "mstabslot",
+      "mstw-plaene",
+      "mstw-trennwand",
+      "msvd-vordach",
+      "mszn-zaun",
       "pdfimport-start"
     ],
     "4361f3c6703cc2354e0cefe1aa82db0249b86f4f4b6d08e3088f90e5553a149b": [

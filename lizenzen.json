@@ -1,6 +1,6 @@
 {
   "format": 3,
-  "ausgestellt": "2026-12-23T09:30:17",
+  "ausgestellt": "2026-12-23T09:30:35",
   "salz": "bfa7e5aa9d925eca60fdb20df2e68499",
   "iterationen": 100000,
   "freigaben": [
@@ -220,6 +220,8 @@
       "mspunktwolke-zylinder",
       "msstepexport",
       "mstabslot",
+      "mstw-plaene",
+      "mstw-trennwand",
       "msvd-vordach",
       "mszn-zaun",
       "pdfimport-start",

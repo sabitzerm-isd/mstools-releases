@@ -1,6 +1,6 @@
 {
   "format": 3,
-  "ausgestellt": "2026-12-23T09:30:35",
+  "ausgestellt": "2026-12-25T17:00:20",
   "salz": "bfa7e5aa9d925eca60fdb20df2e68499",
   "iterationen": 100000,
   "freigaben": [
@@ -34,6 +34,7 @@
       "mspunktwolke-zylinder"
     ],
     "3beb5583708ba0ea15f5a7d610c36097643198c747fe1d12740d7f501a8acd1b": [
+      "msbk-blechkassette",
       "msbohrungen",
       "mscp-carport",
       "msformrohrende",
@@ -50,6 +51,7 @@
       "mspunktwolke-wand",
       "mspunktwolke-zylinder",
       "mstabslot",
+      "mstw-plaene",
       "mstw-trennwand",
       "msvd-vordach",
       "mszn-zaun",
@@ -501,6 +503,7 @@
     "mspunktwolke-wand",
     "mspunktwolke-zylinder",
     "msrohrlaser",
+    "mssl-steigleiter",
     "msstandardtreppe",
     "msstepexport",
     "msstuetzenstoss",

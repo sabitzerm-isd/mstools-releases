@@ -1,6 +1,6 @@
 {
   "format": 3,
-  "ausgestellt": "2026-12-25T17:00:20",
+  "ausgestellt": "2026-12-25T22:27:32",
   "salz": "bfa7e5aa9d925eca60fdb20df2e68499",
   "iterationen": 100000,
   "freigaben": [
@@ -512,6 +512,7 @@
     "mstw-plaene",
     "mstw-trennwand",
     "msvd-vordach",
+    "msvd-vordach-messe",
     "mswh-wandhandlauf",
     "mszn-zaun",
     "passteil",
